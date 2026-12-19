@@ -1,0 +1,3 @@
+transition,count,denominator
+only contributor_confirmation and package_stage,45,45
+changed maintainer-review or acceptance,0,45

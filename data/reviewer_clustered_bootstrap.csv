@@ -1,0 +1,5 @@
+metric,estimate,ci95_lower,ci95_upper,note
+AGM exact recovery rate,0.9736842105263158,0.918918918918919,1,37/38 task-level outputs
+Ordinary exact recovery rate,0.40540540540540543,0.25,0.5555555555555556,15/37 task-level outputs
+Absolute difference,0.5682788051209104,0.4209401709401709,0.7178571428571429,AGM minus ordinary
+Risk ratio,2.4017543859649124,1.7606177606177607,3.7948717948717947,AGM / ordinary

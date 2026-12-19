@@ -1,0 +1,7 @@
+metric,count,total,percent,preferred_direction,note
+Strict structural validation,41,45,91.1,higher_better,Strict v5.2 schema validation; remaining failures are format-level issues
+Risk label correct,45,45,100.0,higher_better,Exact risk label correct in final packages
+Gate status correct,45,45,100.0,higher_better,Review gate status correct in final packages
+Maintainer-review status correct,45,45,100.0,higher_better,Maintainer-review requirement/status correct in final packages
+Contributor confirmation correct,45,45,100.0,higher_better,Contributor confirmation correct in final packages
+Core governance state correct,45,45,100.0,higher_better,Risk label + gate status + maintainer review + contributor confirmation all correct

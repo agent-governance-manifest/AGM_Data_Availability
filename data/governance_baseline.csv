@@ -1,0 +1,11 @@
+measure,count,n,pct
+requires_tests,49,50,0.98
+has_ci_workflow,48,50,0.96
+has_issue_template,44,50,0.88
+has_pr_template,35,50,0.7
+has_security_policy,27,50,0.54
+has_agent_instruction_file,29,50,0.58
+has_agents_md,20,50,0.4
+has_claude_md,15,50,0.3
+has_copilot_instruction,10,50,0.2
+has_agent_related_workflow,30,50,0.6

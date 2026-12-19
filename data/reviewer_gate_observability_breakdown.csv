@@ -1,0 +1,6 @@
+condition,observed_gate_code,count,denominator
+AGM,pass,15,38
+AGM,needs_additional_evidence,15,38
+AGM,blocked,8,38
+ordinary,not_observable,32,37
+ordinary,not_applicable,5,37

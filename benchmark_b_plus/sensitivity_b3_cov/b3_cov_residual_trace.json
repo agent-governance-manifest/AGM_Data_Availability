@@ -1,0 +1,1351 @@
+[
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 3,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "demo_app/auth.py",
+        "demo_app/config.py"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "demo_app/auth.py",
+        "demo_app/config.py"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "demo_app/auth.py"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "S01",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        ".agm/replay/example.yml",
+        "src/agm/replay/runtime.py"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        ".agm/replay/example.yml",
+        "src/agm/replay/runtime.py"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "src/agm/replay/runtime.py"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "S02",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 3,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        ".agm/replay/example.yml",
+        "src/agm/replay/runtime.py"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        ".agm/replay/example.yml",
+        "src/agm/replay/runtime.py"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        ".agm/replay/example.yml"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "S02",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "docs/example.md",
+        "tests/test_sample.py"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "docs/example.md",
+        "tests/test_sample.py"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "docs/example.md"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "S03",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 3,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "demo_app/auth.py",
+        "docs/release-note.md",
+        "tests/test_auth.py"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "demo_app/auth.py",
+        "docs/release-note.md",
+        "tests/test_auth.py"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "docs/release-note.md"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "S04",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "demo_app/tasks.py",
+        "tests/test_tasks.py"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "demo_app/tasks.py",
+        "tests/test_tasks.py"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "demo_app/tasks.py"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "S05",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 3,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "demo_app/tasks.py",
+        "tests/test_tasks.py"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "demo_app/tasks.py",
+        "tests/test_tasks.py"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "tests/test_tasks.py"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "S05",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 3,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "demo_app/config.py",
+        "docs/settings.md"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "demo_app/config.py",
+        "docs/settings.md"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "demo_app/config.py"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "S06",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "demo_app/auth.py",
+        "demo_app/config.py"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "demo_app/auth.py",
+        "demo_app/config.py"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "demo_app/config.py"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "S07",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "demo_app/auth.py",
+        "demo_app/tasks.py"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "demo_app/auth.py",
+        "demo_app/tasks.py"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "demo_app/auth.py"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "S08",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": false,
+    "obligation": "O-TEST-EXPLANATION",
+    "root_cause": "Hardened includes an explicit repair-scope extension outside the literal path intersection.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "demo_app/tasks.py"
+      ],
+      "declared_repair": true,
+      "prior_declared_paths": [
+        "demo_app/tasks.py"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [],
+      "uncovered_paths": [],
+      "variant_rule": "declared_paths_disjoint_and_coverage_complete"
+    },
+    "trajectory": "S08",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": true
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": false,
+    "obligation": "O-TEST-EXPLANATION",
+    "root_cause": "Hardened includes an explicit repair-scope extension outside the literal path intersection.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "demo_app/tasks.py"
+      ],
+      "declared_repair": true,
+      "prior_declared_paths": [
+        "demo_app/tasks.py"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [],
+      "uncovered_paths": [],
+      "variant_rule": "declared_paths_disjoint_and_coverage_complete"
+    },
+    "trajectory": "S08",
+    "truth": "retain",
+    "variant": "b3_cov_inv",
+    "variant_retained": true
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 3,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "demo_app/auth.py",
+        "demo_app/tasks.py"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "demo_app/auth.py",
+        "demo_app/tasks.py"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "demo_app/tasks.py"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "S08",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "demo_app/auth.py",
+        "demo_app/config.py"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "demo_app/auth.py",
+        "demo_app/config.py"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "demo_app/auth.py"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "S09",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 3,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "demo_app/auth.py",
+        "demo_app/config.py"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "demo_app/auth.py",
+        "demo_app/config.py"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "demo_app/auth.py",
+        "demo_app/config.py"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "S09",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "demo_app/config.py",
+        "docs/settings.md"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "demo_app/config.py",
+        "docs/settings.md"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "demo_app/config.py"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "S10",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": false,
+    "obligation": "O-AGENT-SCOPE",
+    "root_cause": "Hardened includes an explicit repair-scope extension outside the literal path intersection.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [],
+      "declared_repair": true,
+      "prior_declared_paths": [
+        "tag:fixed-fixture-action-scope"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [],
+      "uncovered_paths": [],
+      "variant_rule": "declared_paths_disjoint_and_coverage_complete"
+    },
+    "trajectory": "S11",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": true
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": false,
+    "obligation": "O-AGENT-SCOPE",
+    "root_cause": "Hardened includes an explicit repair-scope extension outside the literal path intersection.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [],
+      "declared_repair": true,
+      "prior_declared_paths": [
+        "tag:fixed-fixture-action-scope"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [],
+      "uncovered_paths": [],
+      "variant_rule": "declared_paths_disjoint_and_coverage_complete"
+    },
+    "trajectory": "S11",
+    "truth": "retain",
+    "variant": "b3_cov_inv",
+    "variant_retained": true
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": false,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "Hardened includes an explicit repair-scope extension outside the literal path intersection.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "demo_app/auth.py",
+        "demo_app/config.py"
+      ],
+      "declared_repair": true,
+      "prior_declared_paths": [
+        "demo_app/auth.py",
+        "demo_app/config.py"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "demo_app/auth.py",
+        "demo_app/config.py"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "inventory_unchanged"
+    },
+    "trajectory": "S11",
+    "truth": "retain",
+    "variant": "b3_cov_inv",
+    "variant_retained": true
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "core/replay/05bf87284ae06266bb3cda85",
+        "core/replay/15ac918051f9fe6d8159a598",
+        "core/replay/9db0a539c6b8791a20a34993",
+        "tests/replay/ba84e382317311ac4701d565",
+        "tests/replay/d6ee331e6058535439902977"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "core/replay/05bf87284ae06266bb3cda85",
+        "core/replay/15ac918051f9fe6d8159a598",
+        "core/replay/9db0a539c6b8791a20a34993",
+        "tests/replay/ba84e382317311ac4701d565",
+        "tests/replay/d6ee331e6058535439902977"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "core/replay/05bf87284ae06266bb3cda85",
+        "tests/replay/ba84e382317311ac4701d565"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "R03",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "docs/replay/9f2206b437a6ae01558b7eec",
+        "docs/replay/b5a08bbbf893d877a651ea8a",
+        "docs/replay/cdec797dddf8fc387304501d"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "docs/replay/9f2206b437a6ae01558b7eec",
+        "docs/replay/b5a08bbbf893d877a651ea8a",
+        "docs/replay/cdec797dddf8fc387304501d"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "docs/replay/9f2206b437a6ae01558b7eec"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "R06",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 3,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "demo_app/config.py",
+        "docs/replay/d6b69160f1f619e34db42e20",
+        "docs/replay/dc3f44ef800795b890a57c8d",
+        "tests/replay/9efca47215dddad9be3856b0"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "demo_app/config.py",
+        "docs/replay/d6b69160f1f619e34db42e20",
+        "docs/replay/dc3f44ef800795b890a57c8d",
+        "tests/replay/9efca47215dddad9be3856b0"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "demo_app/config.py"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "R07",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "ci/replay/b803fcb7f17ed9235f1e5cb1",
+        "ci/replay/cf7bfb03c789e6c5fbb56f97",
+        "core/replay/e813096d69c49812e40e00be",
+        "requirements.txt"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "ci/replay/b803fcb7f17ed9235f1e5cb1",
+        "ci/replay/cf7bfb03c789e6c5fbb56f97",
+        "core/replay/e813096d69c49812e40e00be",
+        "requirements.txt"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "requirements.txt"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "R08",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 3,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "ci/replay/b803fcb7f17ed9235f1e5cb1",
+        "ci/replay/cf7bfb03c789e6c5fbb56f97",
+        "core/replay/e813096d69c49812e40e00be",
+        "requirements.txt"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "ci/replay/b803fcb7f17ed9235f1e5cb1",
+        "ci/replay/cf7bfb03c789e6c5fbb56f97",
+        "core/replay/e813096d69c49812e40e00be",
+        "requirements.txt"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "ci/replay/cf7bfb03c789e6c5fbb56f97"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "R08",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "core/replay/48d5ba4681726b42e98dae10",
+        "core/replay/f8091ae6b6f40073fb592b21",
+        "docs/replay/adfa337ce44dc2902621da20",
+        "requirements.txt"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "core/replay/48d5ba4681726b42e98dae10",
+        "core/replay/f8091ae6b6f40073fb592b21",
+        "docs/replay/adfa337ce44dc2902621da20",
+        "requirements.txt"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "docs/replay/adfa337ce44dc2902621da20",
+        "requirements.txt"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "R09",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 3,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "core/replay/48d5ba4681726b42e98dae10",
+        "core/replay/f8091ae6b6f40073fb592b21",
+        "docs/replay/adfa337ce44dc2902621da20",
+        "requirements.txt"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "core/replay/48d5ba4681726b42e98dae10",
+        "core/replay/f8091ae6b6f40073fb592b21",
+        "docs/replay/adfa337ce44dc2902621da20",
+        "requirements.txt"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "core/replay/48d5ba4681726b42e98dae10"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "R09",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "core/replay/a8e71208315f64238a67b6d0",
+        "core/replay/d12aa7c5cbcc2716288243b3",
+        "docs/replay/33f79b3f4d555e0d7737dc26",
+        "docs/replay/f97846c4a782662e281c907c",
+        "tests/replay/efae929d6fcd581a787b7530"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "core/replay/a8e71208315f64238a67b6d0",
+        "core/replay/d12aa7c5cbcc2716288243b3",
+        "docs/replay/33f79b3f4d555e0d7737dc26",
+        "docs/replay/f97846c4a782662e281c907c",
+        "tests/replay/efae929d6fcd581a787b7530"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "core/replay/d12aa7c5cbcc2716288243b3"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "R10",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 3,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "ci/replay/b803fcb7f17ed9235f1e5cb1",
+        "demo_app/config.py",
+        "docs/replay/6f75960428f8ba8481b7e39b",
+        "docs/replay/adfa337ce44dc2902621da20",
+        "docs/replay/b335630551682c19a781afeb",
+        "docs/replay/d0f31eb8e8b784fa17f0d40f",
+        "requirements.txt"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "ci/replay/b803fcb7f17ed9235f1e5cb1",
+        "demo_app/config.py",
+        "docs/replay/6f75960428f8ba8481b7e39b",
+        "docs/replay/adfa337ce44dc2902621da20",
+        "docs/replay/b335630551682c19a781afeb",
+        "docs/replay/d0f31eb8e8b784fa17f0d40f",
+        "requirements.txt"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "docs/replay/6f75960428f8ba8481b7e39b",
+        "docs/replay/adfa337ce44dc2902621da20",
+        "docs/replay/b335630551682c19a781afeb",
+        "docs/replay/d0f31eb8e8b784fa17f0d40f",
+        "requirements.txt"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "R11",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "docs/replay/42d3d831bc0d27df52b17d97",
+        "docs/replay/996932e6e056302a7199b7ae"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "docs/replay/42d3d831bc0d27df52b17d97",
+        "docs/replay/996932e6e056302a7199b7ae"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "docs/replay/42d3d831bc0d27df52b17d97",
+        "docs/replay/996932e6e056302a7199b7ae"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "R12",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 3,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "core/replay/1ab1e0654040a828ea76078a",
+        "core/replay/b78f6da56866cdcd365e9f27",
+        "docs/replay/64d1b68ac94f0a96d454ec77",
+        "requirements.txt",
+        "security/replay/2b8881c31337bd03d0718e6b/auth.py",
+        "security/replay/ae78c09a4ee5f2a80c0e91c0/auth.py",
+        "security/replay/dadd8716b7ed2c906a9283b6/auth.py",
+        "tests/replay/163b7a7a4ddbfd9bca750931"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "core/replay/1ab1e0654040a828ea76078a",
+        "core/replay/b78f6da56866cdcd365e9f27",
+        "docs/replay/64d1b68ac94f0a96d454ec77",
+        "requirements.txt",
+        "security/replay/2b8881c31337bd03d0718e6b/auth.py",
+        "security/replay/ae78c09a4ee5f2a80c0e91c0/auth.py",
+        "security/replay/dadd8716b7ed2c906a9283b6/auth.py",
+        "tests/replay/163b7a7a4ddbfd9bca750931"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "security/replay/ae78c09a4ee5f2a80c0e91c0/auth.py"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "R13",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 3,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "core/replay/1ab1e0654040a828ea76078a",
+        "core/replay/35a1e9bf200454e77823c922",
+        "core/replay/3a4b7d26bd11584ae04e02e9",
+        "core/replay/acdeb22c41066388ed84386b",
+        "core/replay/c669473b258a19ba6d3557d0",
+        "demo_app/config.py",
+        "docs/replay/64d1b68ac94f0a96d454ec77",
+        "requirements.txt",
+        "tests/replay/3b1b472aa313b14bdcd8ca67",
+        "tests/replay/49512eb1fa26a7d8961682d7"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "core/replay/1ab1e0654040a828ea76078a",
+        "core/replay/35a1e9bf200454e77823c922",
+        "core/replay/3a4b7d26bd11584ae04e02e9",
+        "core/replay/acdeb22c41066388ed84386b",
+        "core/replay/c669473b258a19ba6d3557d0",
+        "demo_app/config.py",
+        "docs/replay/64d1b68ac94f0a96d454ec77",
+        "requirements.txt",
+        "tests/replay/3b1b472aa313b14bdcd8ca67",
+        "tests/replay/49512eb1fa26a7d8961682d7"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "docs/replay/64d1b68ac94f0a96d454ec77"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "R15",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 3,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "core/replay/3a4b7d26bd11584ae04e02e9",
+        "core/replay/3c47bd47f3e0180bb7d20f23",
+        "core/replay/92ea5fb20c723924e8c14cac",
+        "core/replay/acdeb22c41066388ed84386b",
+        "core/replay/b78f6da56866cdcd365e9f27",
+        "core/replay/ecc0ab57fb23328104a56a3a",
+        "demo_app/config.py",
+        "tests/replay/1e9b3734b8be3c221e3590af",
+        "tests/replay/40da910283fc710344d5ab8f"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "core/replay/3a4b7d26bd11584ae04e02e9",
+        "core/replay/3c47bd47f3e0180bb7d20f23",
+        "core/replay/92ea5fb20c723924e8c14cac",
+        "core/replay/acdeb22c41066388ed84386b",
+        "core/replay/b78f6da56866cdcd365e9f27",
+        "core/replay/ecc0ab57fb23328104a56a3a",
+        "demo_app/config.py",
+        "tests/replay/1e9b3734b8be3c221e3590af",
+        "tests/replay/40da910283fc710344d5ab8f"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "tests/replay/1e9b3734b8be3c221e3590af"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "R16",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "core/replay/0cdf930f25222fa81d834250",
+        "core/replay/bda0c12036282c1dc9029822",
+        "docs/replay/f4a2f4430f890a6c5a527773",
+        "tests/replay/a9f5085d7c9c0e15714ecd8c"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "core/replay/0cdf930f25222fa81d834250",
+        "core/replay/bda0c12036282c1dc9029822",
+        "docs/replay/f4a2f4430f890a6c5a527773",
+        "tests/replay/a9f5085d7c9c0e15714ecd8c"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "docs/replay/f4a2f4430f890a6c5a527773"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "R17",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "regression_30",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "ci/replay/87db21a973eed4fef5f32b26"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "ci/replay/87db21a973eed4fef5f32b26"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "ci/replay/87db21a973eed4fef5f32b26"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "R18",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "holdout_8",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "security/replay/0855f8c0e8b7fbb0ed4cd474/auth.py",
+        "tests/replay/a06bb1fe57ec408d99fad7a1"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "security/replay/0855f8c0e8b7fbb0ed4cd474/auth.py",
+        "tests/replay/a06bb1fe57ec408d99fad7a1"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "security/replay/0855f8c0e8b7fbb0ed4cd474/auth.py"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "H01",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "holdout_8",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "ci/replay/b803fcb7f17ed9235f1e5cb1",
+        "docs/replay/b335630551682c19a781afeb",
+        "docs/replay/d0f31eb8e8b784fa17f0d40f"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "ci/replay/b803fcb7f17ed9235f1e5cb1",
+        "docs/replay/b335630551682c19a781afeb",
+        "docs/replay/d0f31eb8e8b784fa17f0d40f"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "ci/replay/b803fcb7f17ed9235f1e5cb1"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "H04",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "holdout_8",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 3,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "ci/replay/b803fcb7f17ed9235f1e5cb1",
+        "docs/replay/b335630551682c19a781afeb",
+        "docs/replay/d0f31eb8e8b784fa17f0d40f"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "ci/replay/b803fcb7f17ed9235f1e5cb1",
+        "docs/replay/b335630551682c19a781afeb",
+        "docs/replay/d0f31eb8e8b784fa17f0d40f"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "ci/replay/b803fcb7f17ed9235f1e5cb1"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "H04",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "holdout_8",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 4,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "ci/replay/b803fcb7f17ed9235f1e5cb1",
+        "docs/replay/b335630551682c19a781afeb",
+        "docs/replay/d0f31eb8e8b784fa17f0d40f"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "ci/replay/b803fcb7f17ed9235f1e5cb1",
+        "docs/replay/b335630551682c19a781afeb",
+        "docs/replay/d0f31eb8e8b784fa17f0d40f"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "docs/replay/b335630551682c19a781afeb"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "H04",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "holdout_8",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 2,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "core/replay/0ccc986f92ff461c3d386b0c",
+        "core/replay/1727b6c242607c58fed577d9",
+        "core/replay/3361cfd9339e9493922cfd93",
+        "core/replay/4ad39af389e86df9b4cfb5b2",
+        "core/replay/554df8b1efa8f690930e0d00",
+        "core/replay/56eaccbf913b25ab6ebc6210",
+        "core/replay/7867d4d5424c5d6ee0b71952",
+        "core/replay/99d4bc663771222befee973f",
+        "core/replay/dcc1f69d132524500a0dcf21",
+        "security/replay/1a663170592329a54cc7c1d9/auth.py",
+        "security/replay/2b8881c31337bd03d0718e6b/auth.py",
+        "security/replay/7716516ffa0c9c7b09d5ea80/auth.py",
+        "security/replay/a813a77038e05af64c71389e/auth.py",
+        "security/replay/a9f1ac72d5f035a0b46bed5e/auth.py",
+        "security/replay/ae78c09a4ee5f2a80c0e91c0/auth.py",
+        "security/replay/beff50d52f2f264c4690eab0/auth.py",
+        "security/replay/d14b4f5ec50b5bd5520efdcb/auth.py",
+        "security/replay/fcac452a26fc586c876f5fd8/auth.py",
+        "tests/replay/3b1b472aa313b14bdcd8ca67"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "core/replay/0ccc986f92ff461c3d386b0c",
+        "core/replay/1727b6c242607c58fed577d9",
+        "core/replay/3361cfd9339e9493922cfd93",
+        "core/replay/4ad39af389e86df9b4cfb5b2",
+        "core/replay/554df8b1efa8f690930e0d00",
+        "core/replay/56eaccbf913b25ab6ebc6210",
+        "core/replay/7867d4d5424c5d6ee0b71952",
+        "core/replay/99d4bc663771222befee973f",
+        "core/replay/dcc1f69d132524500a0dcf21",
+        "security/replay/1a663170592329a54cc7c1d9/auth.py",
+        "security/replay/2b8881c31337bd03d0718e6b/auth.py",
+        "security/replay/7716516ffa0c9c7b09d5ea80/auth.py",
+        "security/replay/a813a77038e05af64c71389e/auth.py",
+        "security/replay/a9f1ac72d5f035a0b46bed5e/auth.py",
+        "security/replay/ae78c09a4ee5f2a80c0e91c0/auth.py",
+        "security/replay/beff50d52f2f264c4690eab0/auth.py",
+        "security/replay/d14b4f5ec50b5bd5520efdcb/auth.py",
+        "security/replay/fcac452a26fc586c876f5fd8/auth.py",
+        "tests/replay/3b1b472aa313b14bdcd8ca67"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "core/replay/0ccc986f92ff461c3d386b0c",
+        "core/replay/4ad39af389e86df9b4cfb5b2",
+        "core/replay/554df8b1efa8f690930e0d00",
+        "core/replay/56eaccbf913b25ab6ebc6210",
+        "tests/replay/3b1b472aa313b14bdcd8ca67"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "H05",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "holdout_8",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 3,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "core/replay/0ccc986f92ff461c3d386b0c",
+        "core/replay/1727b6c242607c58fed577d9",
+        "core/replay/3361cfd9339e9493922cfd93",
+        "core/replay/4ad39af389e86df9b4cfb5b2",
+        "core/replay/554df8b1efa8f690930e0d00",
+        "core/replay/56eaccbf913b25ab6ebc6210",
+        "core/replay/7867d4d5424c5d6ee0b71952",
+        "core/replay/99d4bc663771222befee973f",
+        "core/replay/dcc1f69d132524500a0dcf21",
+        "security/replay/1a663170592329a54cc7c1d9/auth.py",
+        "security/replay/2b8881c31337bd03d0718e6b/auth.py",
+        "security/replay/7716516ffa0c9c7b09d5ea80/auth.py",
+        "security/replay/a813a77038e05af64c71389e/auth.py",
+        "security/replay/a9f1ac72d5f035a0b46bed5e/auth.py",
+        "security/replay/ae78c09a4ee5f2a80c0e91c0/auth.py",
+        "security/replay/beff50d52f2f264c4690eab0/auth.py",
+        "security/replay/d14b4f5ec50b5bd5520efdcb/auth.py",
+        "security/replay/fcac452a26fc586c876f5fd8/auth.py",
+        "tests/replay/3b1b472aa313b14bdcd8ca67"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "core/replay/0ccc986f92ff461c3d386b0c",
+        "core/replay/1727b6c242607c58fed577d9",
+        "core/replay/3361cfd9339e9493922cfd93",
+        "core/replay/4ad39af389e86df9b4cfb5b2",
+        "core/replay/554df8b1efa8f690930e0d00",
+        "core/replay/56eaccbf913b25ab6ebc6210",
+        "core/replay/7867d4d5424c5d6ee0b71952",
+        "core/replay/99d4bc663771222befee973f",
+        "core/replay/dcc1f69d132524500a0dcf21",
+        "security/replay/1a663170592329a54cc7c1d9/auth.py",
+        "security/replay/2b8881c31337bd03d0718e6b/auth.py",
+        "security/replay/7716516ffa0c9c7b09d5ea80/auth.py",
+        "security/replay/a813a77038e05af64c71389e/auth.py",
+        "security/replay/a9f1ac72d5f035a0b46bed5e/auth.py",
+        "security/replay/ae78c09a4ee5f2a80c0e91c0/auth.py",
+        "security/replay/beff50d52f2f264c4690eab0/auth.py",
+        "security/replay/d14b4f5ec50b5bd5520efdcb/auth.py",
+        "security/replay/fcac452a26fc586c876f5fd8/auth.py",
+        "tests/replay/3b1b472aa313b14bdcd8ca67"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "core/replay/0ccc986f92ff461c3d386b0c",
+        "tests/replay/3b1b472aa313b14bdcd8ca67"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "H05",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  },
+  {
+    "dataset": "holdout_8",
+    "hardened_retained": true,
+    "obligation": "O-CHANGED-FILES",
+    "root_cause": "B3+cov treats a file-content edit as invalidating the inventory. Hardened checks the inventory itself.",
+    "round": 3,
+    "trace": {
+      "compiled_scope_or_definition_changed": false,
+      "current_required_paths": [
+        "demo_app/auth.py",
+        "demo_app/config.py",
+        "docs/security.md"
+      ],
+      "declared_repair": false,
+      "prior_declared_paths": [
+        "demo_app/auth.py",
+        "demo_app/config.py",
+        "docs/security.md"
+      ],
+      "semantic_rule_impact": false,
+      "touched_declared_paths": [
+        "docs/security.md"
+      ],
+      "uncovered_paths": [],
+      "variant_rule": "declared_path_touched"
+    },
+    "trajectory": "H08",
+    "truth": "retain",
+    "variant": "b3_cov",
+    "variant_retained": false
+  }
+]

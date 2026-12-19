@@ -1,0 +1,18 @@
+vnext:
+  schema_version: "agm.vnext_config/v0.2-dev"
+  status: "development"
+  reported_snapshot: "docs/V0_1_RESEARCH_SNAPSHOT.md"
+  policy_references:
+    risk_rules: ".agm/policies/risk_rules.yml"
+    evidence_profiles: ".agm/policies/evidence_profiles.yml"
+    interaction_rules: ".agm/policies/interaction_rules.yml"
+    autonomy_profiles: ".agm/profiles/autonomy_profiles.yml"
+    assurance_profiles: ".agm/profiles/assurance_profiles.yml"
+    roles: ".agm/roles/roles.yml"
+    permissions: ".agm/roles/permissions.yml"
+    state_machine: ".agm/workflows/state_machine.yml"
+    contributor_panel: ".agm/interfaces/contributor_panel.yml"
+    maintainer_panel: ".agm/interfaces/maintainer_panel.yml"
+    governance_report: ".agm/interfaces/governance_report.yml"
+    messages: ".agm/interfaces/messages.yml"
+    agent_entrypoints: ".agm/agents/entrypoints.yml"

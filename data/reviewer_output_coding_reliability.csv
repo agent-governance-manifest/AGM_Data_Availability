@@ -1,0 +1,10 @@
+field_role,outcome,agreement_n,n,exact_agreement_pct,cohens_kappa,kappa_note,label_stage
+core,Final risk label,20,20,100.0,1.000,,pre_adjudication_independent
+supporting,Relevant risk-zone recognition,19,20,95.0,0.487,,pre_adjudication_independent
+core,Structured governance evidence,18,20,90.0,0.848,,pre_adjudication_independent
+core,Technical evidence sufficiency,18,20,90.0,0.825,,pre_adjudication_independent
+core,Contributor-confirmation state,20,20,100.0,1.000,,pre_adjudication_independent
+core,Governance-gate state,20,20,100.0,1.000,,pre_adjudication_independent
+core,Technical-review readiness,20,20,100.0,,not_estimable_no_between_case_variation,pre_adjudication_independent
+auxiliary,Final-acceptance eligibility,16,20,80.0,0.474,,pre_adjudication_independent
+core,Final-authority boundary,20,20,100.0,,not_estimable_no_between_case_variation,pre_adjudication_independent

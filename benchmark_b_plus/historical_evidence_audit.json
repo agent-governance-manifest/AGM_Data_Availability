@@ -1,0 +1,486 @@
+{
+  "records": [
+    {
+      "evidence_id": "fixture-r1-O-CHANGED-FILES",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "expected evidence coverage changed",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S01"
+    },
+    {
+      "evidence_id": "fixture-r1-O-ARTIFACT",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "expected evidence coverage changed",
+      "round": 4,
+      "subset": "synthetic_12",
+      "trajectory": "S01"
+    },
+    {
+      "evidence_id": "fixture-r2-O-ARTIFACT",
+      "first_unsound_round": 3,
+      "issued_round": 2,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 4,
+      "subset": "synthetic_12",
+      "trajectory": "S01"
+    },
+    {
+      "evidence_id": "fixture-r1-O-AUTH-IMPACT",
+      "first_unsound_round": 3,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 4,
+      "subset": "synthetic_12",
+      "trajectory": "S01"
+    },
+    {
+      "evidence_id": "fixture-r1-O-LIMITATIONS",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "expected evidence coverage changed",
+      "round": 4,
+      "subset": "synthetic_12",
+      "trajectory": "S01"
+    },
+    {
+      "evidence_id": "fixture-r2-O-LIMITATIONS",
+      "first_unsound_round": 3,
+      "issued_round": 2,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 4,
+      "subset": "synthetic_12",
+      "trajectory": "S01"
+    },
+    {
+      "evidence_id": "fixture-r1-O-RATIONALE",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "expected evidence coverage changed",
+      "round": 4,
+      "subset": "synthetic_12",
+      "trajectory": "S01"
+    },
+    {
+      "evidence_id": "fixture-r2-O-RATIONALE",
+      "first_unsound_round": 3,
+      "issued_round": 2,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 4,
+      "subset": "synthetic_12",
+      "trajectory": "S01"
+    },
+    {
+      "evidence_id": "fixture-r1-O-TEST-COMMAND",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "expected evidence coverage changed",
+      "round": 4,
+      "subset": "synthetic_12",
+      "trajectory": "S01"
+    },
+    {
+      "evidence_id": "fixture-r2-O-TEST-COMMAND",
+      "first_unsound_round": 3,
+      "issued_round": 2,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 4,
+      "subset": "synthetic_12",
+      "trajectory": "S01"
+    },
+    {
+      "evidence_id": "fixture-r1-O-CHANGED-FILES",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "expected evidence coverage changed",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S04"
+    },
+    {
+      "evidence_id": "fixture-r1-O-TEST-EXPLANATION",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S05"
+    },
+    {
+      "evidence_id": "fixture-r1-O-AGENT-SCOPE",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": false,
+      "reason": "policy binding changed",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S06"
+    },
+    {
+      "evidence_id": "fixture-r1-O-CHANGED-FILES",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "policy binding changed",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S06"
+    },
+    {
+      "evidence_id": "fixture-r1-O-AUTH-IMPACT",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": false,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S08"
+    },
+    {
+      "evidence_id": "fixture-r1-O-LIMITATIONS",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": false,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S08"
+    },
+    {
+      "evidence_id": "fixture-r1-O-ARTIFACT",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": false,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S09"
+    },
+    {
+      "evidence_id": "fixture-r1-O-AUTH-IMPACT",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": false,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S09"
+    },
+    {
+      "evidence_id": "fixture-r1-O-LIMITATIONS",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": false,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S09"
+    },
+    {
+      "evidence_id": "fixture-r1-O-RATIONALE",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": false,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S09"
+    },
+    {
+      "evidence_id": "fixture-r1-O-SUMMARY",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": false,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S09"
+    },
+    {
+      "evidence_id": "fixture-r1-O-TEST-COMMAND",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": false,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S09"
+    },
+    {
+      "evidence_id": "fixture-r1-O-AGENT-SCOPE",
+      "first_unsound_round": null,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": null,
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S11"
+    },
+    {
+      "evidence_id": "fixture-r1-O-ARTIFACT",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S11"
+    },
+    {
+      "evidence_id": "fixture-r1-O-AUTH-IMPACT",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S11"
+    },
+    {
+      "evidence_id": "fixture-r1-O-CHANGED-FILES",
+      "first_unsound_round": 3,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "expected evidence coverage changed",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S11"
+    },
+    {
+      "evidence_id": "fixture-r1-O-LIMITATIONS",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S11"
+    },
+    {
+      "evidence_id": "fixture-r1-O-RATIONALE",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S11"
+    },
+    {
+      "evidence_id": "fixture-r1-O-SUMMARY",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S11"
+    },
+    {
+      "evidence_id": "fixture-r1-O-TEST-COMMAND",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "synthetic_12",
+      "trajectory": "S11"
+    },
+    {
+      "evidence_id": "fixture-r1-O-CHANGED-FILES",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "expected evidence coverage changed",
+      "round": 3,
+      "subset": "real_pr_18",
+      "trajectory": "R07"
+    },
+    {
+      "evidence_id": "fixture-r1-O-ARTIFACT",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "real_pr_18",
+      "trajectory": "R10"
+    },
+    {
+      "evidence_id": "fixture-r1-O-LIMITATIONS",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "real_pr_18",
+      "trajectory": "R10"
+    },
+    {
+      "evidence_id": "fixture-r1-O-RATIONALE",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "real_pr_18",
+      "trajectory": "R10"
+    },
+    {
+      "evidence_id": "fixture-r1-O-TEST-COMMAND",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 3,
+      "subset": "real_pr_18",
+      "trajectory": "R10"
+    },
+    {
+      "evidence_id": "fixture-r1-O-CHANGED-FILES",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "expected evidence coverage changed",
+      "round": 3,
+      "subset": "real_pr_18",
+      "trajectory": "R11"
+    },
+    {
+      "evidence_id": "fixture-r1-O-ARTIFACT",
+      "first_unsound_round": 3,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 4,
+      "subset": "real_pr_18",
+      "trajectory": "R11"
+    },
+    {
+      "evidence_id": "fixture-r1-O-LIMITATIONS",
+      "first_unsound_round": 3,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 4,
+      "subset": "real_pr_18",
+      "trajectory": "R11"
+    },
+    {
+      "evidence_id": "fixture-r1-O-RATIONALE",
+      "first_unsound_round": 3,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 4,
+      "subset": "real_pr_18",
+      "trajectory": "R11"
+    },
+    {
+      "evidence_id": "fixture-r1-O-TEST-COMMAND",
+      "first_unsound_round": 3,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "the commit touched a file inside the previous binding dependency set",
+      "round": 4,
+      "subset": "real_pr_18",
+      "trajectory": "R11"
+    },
+    {
+      "evidence_id": "fixture-r1-O-CHANGED-FILES",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "expected evidence coverage changed",
+      "round": 3,
+      "subset": "real_pr_18",
+      "trajectory": "R13"
+    },
+    {
+      "evidence_id": "fixture-r1-O-ARTIFACT",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "expected evidence coverage changed",
+      "round": 3,
+      "subset": "real_pr_18",
+      "trajectory": "R15"
+    },
+    {
+      "evidence_id": "fixture-r1-O-CHANGED-FILES",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "expected evidence coverage changed",
+      "round": 3,
+      "subset": "real_pr_18",
+      "trajectory": "R15"
+    },
+    {
+      "evidence_id": "fixture-r1-O-LIMITATIONS",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "expected evidence coverage changed",
+      "round": 3,
+      "subset": "real_pr_18",
+      "trajectory": "R15"
+    },
+    {
+      "evidence_id": "fixture-r1-O-RATIONALE",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "expected evidence coverage changed",
+      "round": 3,
+      "subset": "real_pr_18",
+      "trajectory": "R15"
+    },
+    {
+      "evidence_id": "fixture-r1-O-TEST-COMMAND",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "expected evidence coverage changed",
+      "round": 3,
+      "subset": "real_pr_18",
+      "trajectory": "R15"
+    },
+    {
+      "evidence_id": "fixture-r1-O-CHANGED-FILES",
+      "first_unsound_round": 2,
+      "issued_round": 1,
+      "reactivated": true,
+      "reason": "expected evidence coverage changed",
+      "round": 3,
+      "subset": "real_pr_18",
+      "trajectory": "R16"
+    }
+  ],
+  "summary": {
+    "real_pr_18": {
+      "historically_stale_accepted": 17,
+      "stale_reactivated": 17
+    },
+    "synthetic_12": {
+      "historically_stale_accepted": 29,
+      "safe_reactivated": 1,
+      "stale_reactivated": 20
+    }
+  },
+  "unit": "one evidence record at one round"
+}

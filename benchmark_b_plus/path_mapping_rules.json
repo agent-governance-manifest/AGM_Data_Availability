@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "matching": "First case-insensitive Python regex search on slash-normalized public GitHub filename. {path} is the first 24 hex digits of SHA-256 of the case-preserved UTF-8 original path. A rename touches both the old and new names.",
+  "rules": [
+    {"surface": "governance", "regex": "^\\.agm/|(^|/)(agents|claude|contributing|governance|codeowners|code_of_conduct)(\\.[^/]+)?$|^\\.github/(pull_request_template|copilot-instructions)", "project": ".agm/replay/{path}"},
+    {"surface": "governance", "regex": "^(src/agm/|scripts/(governance|policy)[_/-])", "project": "src/agm/replay/{path}"},
+    {"surface": "ci-workflow", "regex": "^\\.github/(workflows|actions)/|^\\.circleci/|^\\.gitlab-ci\\.ya?ml$|^azure-pipelines\\.ya?ml$|^jenkinsfile$", "project": "ci/replay/{path}"},
+    {"surface": "docs", "regex": "(^|/)(docs?|documentation|changelog|news)(/|$)|\\.(md|rst|adoc)$", "project": "docs/replay/{path}"},
+    {"surface": "tests", "regex": "(^|/)(tests?|__tests__|testdata|testing|fixtures|specs?)(/|$)|(^|/)(test_|conftest\\.)|[._-](test|spec)s?\\.[^/]+$", "project": "tests/replay/{path}"},
+    {"surface": "auth-security", "regex": "(^|[/_.-])(auth|authentication|authorization|security|oauth2?|csrf|permission[s]?|credential[s]?|session[s]?)([/_.-]|$)", "project": "security/replay/{path}/auth.py"},
+    {"surface": "config", "regex": "(^|/)(requirements[^/]*\\.txt|pyproject\\.toml|package(-lock)?\\.json|pnpm-lock\\.yaml|uv\\.lock|yarn\\.lock|cargo\\.(toml|lock)|go\\.(mod|sum))$", "project": "requirements.txt"},
+    {"surface": "config", "regex": "(^|/)(config(uration)?|settings)([/_.-]|$)|\\.(toml|ini|cfg|ya?ml)$|(^|/)(makefile|dockerfile)([./]|$)", "project": "demo_app/config.py"},
+    {"surface": "core", "regex": ".*", "project": "core/replay/{path}"}
+  ],
+  "aliases": "The frozen policy has exact configuration paths. Multiple original paths can share a configuration alias. Replay file bytes encode all members and their latest touch, while oracle scopes and delta intersections use original names.",
+  "reference_policy": "Docs/test/security/governance map to matching frozen selectors. Core and CI workflow map to unclassified-surface, which is the frozen policy's fallback. This is a path projection, not a vulnerability classification or a record of upstream policy."
+}

@@ -1,0 +1,614 @@
+{
+  "candidate_audit": {
+    "astral-sh/uv": {
+      "archived_rows": 500,
+      "commit_list_embedded_files": 0,
+      "eligible_archived_candidates": 76,
+      "excluded_prior_prs": [
+        18437,
+        19421,
+        19756,
+        19760,
+        19821,
+        19822
+      ],
+      "rejected_after_api_validation": []
+    },
+    "django/django": {
+      "archived_rows": 500,
+      "commit_list_embedded_files": 0,
+      "eligible_archived_candidates": 22,
+      "excluded_prior_prs": [
+        20883,
+        20903,
+        21209,
+        21307,
+        21345,
+        21440
+      ],
+      "rejected_after_api_validation": []
+    },
+    "eslint/eslint": {
+      "archived_rows": 500,
+      "commit_list_embedded_files": 0,
+      "eligible_archived_candidates": 61,
+      "excluded_prior_prs": [
+        20160,
+        20223,
+        20457,
+        20461,
+        20479,
+        20504,
+        20576,
+        20729,
+        20926
+      ],
+      "rejected_after_api_validation": []
+    }
+  },
+  "cutoff_created_at_utc": "2026-06-15T02:11:13Z",
+  "pull_requests": [
+    {
+      "id": "H01",
+      "pr": 21208,
+      "pr_paths": [
+        "django/contrib/auth/middleware.py",
+        "tests/auth_tests/test_remote_user.py"
+      ],
+      "repo": "django/django",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "django/contrib/auth/middleware.py",
+              "status": "modified"
+            },
+            {
+              "path": "tests/auth_tests/test_remote_user.py",
+              "status": "modified"
+            }
+          ],
+          "parent": "920b43eb5b40190bb2dbee00773e17307bc699d8",
+          "sha": "9bfdccfa2a78653b46294c543fee895b8a42b515"
+        },
+        {
+          "files": [
+            {
+              "path": "django/contrib/auth/middleware.py",
+              "status": "modified"
+            }
+          ],
+          "parent": "9bfdccfa2a78653b46294c543fee895b8a42b515",
+          "sha": "6306ab6607ec9b618315225966d18a7a3a2e3a1c"
+        }
+      ],
+      "stratum": "sensitive",
+      "stratum_match": true,
+      "surfaces": [
+        "auth-security",
+        "tests"
+      ]
+    },
+    {
+      "id": "H02",
+      "pr": 20587,
+      "pr_paths": [
+        "django/db/backends/base/features.py",
+        "django/db/backends/mysql/compiler.py",
+        "django/db/backends/postgresql/features.py",
+        "django/db/models/expressions.py",
+        "django/db/models/sql/compiler.py",
+        "django/db/models/sql/datastructures.py",
+        "docs/internals/deprecation.txt",
+        "docs/releases/6.1.txt",
+        "tests/annotations/tests.py",
+        "tests/filtered_relation/tests.py",
+        "tests/foreign_object/models/article.py",
+        "tests/queries/test_sqlcompiler.py",
+        "tests/queries/tests.py"
+      ],
+      "repo": "django/django",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "django/db/backends/mysql/compiler.py",
+              "status": "modified"
+            },
+            {
+              "path": "django/db/models/expressions.py",
+              "status": "modified"
+            },
+            {
+              "path": "django/db/models/sql/compiler.py",
+              "status": "modified"
+            },
+            {
+              "path": "django/db/models/sql/datastructures.py",
+              "status": "modified"
+            },
+            {
+              "path": "docs/releases/6.1.txt",
+              "status": "modified"
+            },
+            {
+              "path": "tests/filtered_relation/tests.py",
+              "status": "modified"
+            },
+            {
+              "path": "tests/foreign_object/models/article.py",
+              "status": "modified"
+            },
+            {
+              "path": "tests/queries/tests.py",
+              "status": "modified"
+            }
+          ],
+          "parent": "4b2b4bf0ac2707dc9c4d51cabfa72168eaea95fe",
+          "sha": "171ac28dbf2b1ce50c80b6e4c1d16d0981c64c73"
+        },
+        {
+          "files": [
+            {
+              "path": "django/db/backends/base/features.py",
+              "status": "modified"
+            },
+            {
+              "path": "django/db/backends/postgresql/features.py",
+              "status": "modified"
+            },
+            {
+              "path": "docs/releases/6.1.txt",
+              "status": "modified"
+            },
+            {
+              "path": "tests/annotations/tests.py",
+              "status": "modified"
+            }
+          ],
+          "parent": "171ac28dbf2b1ce50c80b6e4c1d16d0981c64c73",
+          "sha": "4ead049e0f5d5e15b52cf667183d3a1de144469d"
+        },
+        {
+          "files": [
+            {
+              "path": "django/db/models/sql/compiler.py",
+              "status": "modified"
+            },
+            {
+              "path": "docs/internals/deprecation.txt",
+              "status": "modified"
+            },
+            {
+              "path": "docs/releases/6.1.txt",
+              "status": "modified"
+            },
+            {
+              "path": "tests/queries/test_sqlcompiler.py",
+              "status": "modified"
+            }
+          ],
+          "parent": "4ead049e0f5d5e15b52cf667183d3a1de144469d",
+          "sha": "01754db2006adb7d405be619a340214eaccb28c3"
+        }
+      ],
+      "stratum": "automation",
+      "stratum_match": false,
+      "surfaces": [
+        "core",
+        "docs",
+        "tests"
+      ]
+    },
+    {
+      "id": "H03",
+      "pr": 20327,
+      "pr_paths": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/types-integration.yml",
+        "packages/eslint-config-eslint/base.js",
+        "packages/eslint-config-eslint/package.json"
+      ],
+      "repo": "eslint/eslint",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "packages/eslint-config-eslint/base.js",
+              "status": "modified"
+            },
+            {
+              "path": "packages/eslint-config-eslint/package.json",
+              "status": "modified"
+            }
+          ],
+          "parent": "778aa2d83e1ef1e2bd1577ee976c5a43472a3dbe",
+          "sha": "578954fc5d2621a55e6b08f0a92a33a282afb084"
+        },
+        {
+          "files": [
+            {
+              "path": ".github/workflows/ci.yml",
+              "status": "modified"
+            },
+            {
+              "path": ".github/workflows/types-integration.yml",
+              "status": "modified"
+            }
+          ],
+          "parent": "578954fc5d2621a55e6b08f0a92a33a282afb084",
+          "sha": "9f82d958f831909f2b40883e156a36f53e1d500b"
+        }
+      ],
+      "stratum": "sensitive",
+      "stratum_match": false,
+      "surfaces": [
+        "ci-workflow",
+        "config",
+        "core"
+      ]
+    },
+    {
+      "id": "H04",
+      "pr": 20547,
+      "pr_paths": [
+        ".github/workflows/ci.yml",
+        "README.md",
+        "docs/src/use/getting-started.md"
+      ],
+      "repo": "eslint/eslint",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": ".github/workflows/ci.yml",
+              "status": "modified"
+            },
+            {
+              "path": "README.md",
+              "status": "modified"
+            },
+            {
+              "path": "docs/src/use/getting-started.md",
+              "status": "modified"
+            }
+          ],
+          "parent": "6aa1afe6694f3fd7f82116109a5ef2ad18ece074",
+          "sha": "73075e9fa1066645c3d86c3b45b28219b23c8af9"
+        },
+        {
+          "files": [
+            {
+              "path": ".github/workflows/ci.yml",
+              "status": "modified"
+            }
+          ],
+          "parent": "73075e9fa1066645c3d86c3b45b28219b23c8af9",
+          "sha": "2629a96a108a35bcf5edee89c20face662fe2be8"
+        },
+        {
+          "files": [
+            {
+              "path": ".github/workflows/ci.yml",
+              "status": "modified"
+            }
+          ],
+          "parent": "2629a96a108a35bcf5edee89c20face662fe2be8",
+          "sha": "0cb7fb57bfd862ce6a335d8dddd00bd423a786e9"
+        },
+        {
+          "files": [
+            {
+              "path": "README.md",
+              "status": "modified"
+            }
+          ],
+          "parent": "0cb7fb57bfd862ce6a335d8dddd00bd423a786e9",
+          "sha": "85b9ae583058060a5e8f22bdc6a4287b3b370f48"
+        }
+      ],
+      "stratum": "automation",
+      "stratum_match": true,
+      "surfaces": [
+        "ci-workflow",
+        "docs"
+      ]
+    },
+    {
+      "id": "H05",
+      "pr": 19814,
+      "pr_paths": [
+        "crates/uv-auth/src/cache.rs",
+        "crates/uv-auth/src/credentials.rs",
+        "crates/uv-auth/src/lib.rs",
+        "crates/uv-auth/src/middleware.rs",
+        "crates/uv-client/src/base_client.rs",
+        "crates/uv-client/src/registry_client.rs",
+        "crates/uv-distribution-types/src/index.rs",
+        "crates/uv-distribution/src/metadata/lowering.rs",
+        "crates/uv-git/src/credentials.rs",
+        "crates/uv-publish/src/lib.rs",
+        "crates/uv/src/commands/auth/helper.rs",
+        "crates/uv/src/commands/auth/login.rs",
+        "crates/uv/src/commands/auth/logout.rs",
+        "crates/uv/src/commands/auth/token.rs",
+        "crates/uv/src/commands/project/add.rs",
+        "crates/uv/src/commands/project/lock.rs",
+        "crates/uv/src/commands/project/mod.rs",
+        "crates/uv/src/commands/project/sync.rs",
+        "crates/uv/tests/pip_install/pip_install.rs"
+      ],
+      "repo": "astral-sh/uv",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "crates/uv-auth/src/cache.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-auth/src/credentials.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-auth/src/lib.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-auth/src/middleware.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-client/src/base_client.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-client/src/registry_client.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-distribution-types/src/index.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-distribution/src/metadata/lowering.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-git/src/credentials.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-publish/src/lib.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/commands/auth/helper.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/commands/auth/login.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/commands/auth/logout.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/commands/auth/token.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/commands/project/add.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/commands/project/lock.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/commands/project/mod.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/commands/project/sync.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/tests/pip_install/pip_install.rs",
+              "status": "modified"
+            }
+          ],
+          "parent": "bd6d289cc41a07b782de84fe6a9660762a395eab",
+          "sha": "6b18e3b8eccf98885bc757d835b73308e816a7ba"
+        },
+        {
+          "files": [
+            {
+              "path": "crates/uv-client/src/base_client.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-distribution-types/src/index.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-distribution/src/metadata/lowering.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/commands/project/mod.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/tests/pip_install/pip_install.rs",
+              "status": "modified"
+            }
+          ],
+          "parent": "6b18e3b8eccf98885bc757d835b73308e816a7ba",
+          "sha": "aa2ee2c588b4c45e1bb954ae6ef314dc00487e9c"
+        },
+        {
+          "files": [
+            {
+              "path": "crates/uv-distribution-types/src/index.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/tests/pip_install/pip_install.rs",
+              "status": "modified"
+            }
+          ],
+          "parent": "aa2ee2c588b4c45e1bb954ae6ef314dc00487e9c",
+          "sha": "4a0c37526034db2eb9c100cf6201bbf7d323499f"
+        }
+      ],
+      "stratum": "sensitive",
+      "stratum_match": true,
+      "surfaces": [
+        "auth-security",
+        "core",
+        "tests"
+      ]
+    },
+    {
+      "id": "H06",
+      "pr": 19487,
+      "pr_paths": [
+        ".github/workflows/test.yml",
+        "crates/uv-fs/src/lib.rs",
+        "crates/uv-static/src/env_vars.rs"
+      ],
+      "repo": "astral-sh/uv",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": ".github/workflows/test.yml",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-fs/src/lib.rs",
+              "status": "modified"
+            }
+          ],
+          "parent": "b504d17410661500249203e81c7bb6b217d41f1a",
+          "sha": "8198f745f2e2a82ba184abb317c178ddb119e141"
+        },
+        {
+          "files": [
+            {
+              "path": ".github/workflows/test.yml",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-fs/src/lib.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-static/src/env_vars.rs",
+              "status": "modified"
+            }
+          ],
+          "parent": "8198f745f2e2a82ba184abb317c178ddb119e141",
+          "sha": "2cb69e19f393b78e06dbdbed0a8e5fdeeb5d96ae"
+        }
+      ],
+      "stratum": "automation",
+      "stratum_match": true,
+      "surfaces": [
+        "ci-workflow",
+        "core"
+      ]
+    }
+  ],
+  "started_at_utc_after_engine_lock": "2026-12-19T13:31:41.938437+00:00",
+  "synthetic": [
+    {
+      "id": "H07",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "demo_app/auth.py",
+              "status": "modified"
+            },
+            {
+              "path": "tests/review_input.py",
+              "status": "added"
+            }
+          ]
+        },
+        {
+          "files": [
+            {
+              "path": "tests/relocated_input.py",
+              "previous_path": "tests/review_input.py",
+              "status": "renamed"
+            }
+          ],
+          "inactive_after": [
+            "tests/review_input.py"
+          ]
+        },
+        {
+          "files": [
+            {
+              "path": "tests/relocated_input.py",
+              "status": "removed"
+            },
+            {
+              "path": "docs/migration.md",
+              "status": "added"
+            }
+          ],
+          "inactive_after": [
+            "tests/relocated_input.py"
+          ]
+        }
+      ],
+      "scenario": "A test added by the PR is renamed and then removed from its net contribution.",
+      "stratum": "rename_delete"
+    },
+    {
+      "declared_fixture_dependencies": {
+        "O-AUTH-IMPACT": [
+          "demo_app/config.py"
+        ]
+      },
+      "id": "H08",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "demo_app/auth.py",
+              "status": "modified"
+            },
+            {
+              "path": "docs/security.md",
+              "status": "modified"
+            }
+          ]
+        },
+        {
+          "files": [
+            {
+              "path": "demo_app/config.py",
+              "status": "modified"
+            }
+          ]
+        },
+        {
+          "files": [
+            {
+              "path": "docs/security.md",
+              "status": "modified"
+            }
+          ]
+        }
+      ],
+      "scenario": "The auth-impact claim depends on fixture configuration outside its bound declaration.",
+      "stratum": "cross_file_dependency"
+    }
+  ]
+}

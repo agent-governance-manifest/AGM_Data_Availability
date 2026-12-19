@@ -1,0 +1,24 @@
+{
+  "branch": "feat/vnext-hardened-lifecycle",
+  "frozen_parent": "6939a6602652acc1493658e0fc93125824df7cb0",
+  "hardened_sha": "8ff642457b5916da920c0bd203559bcaabc12d4b",
+  "offline_replay": {
+    "benchmark_selftests_passed": 11,
+    "byte_identical_non_timing_outputs": {
+      "benchmark_metrics_functional.json": "dafabb52e5f69aa458372ee80a2b38088e43229ad5ea36c700be2455aa9f059c",
+      "benchmark_round_functional.json": "94626c51eecc762301d6aeaf7e89978c0ceef5a380dfd77b90e7778d32bbdbec"
+    },
+    "functional_hash": "dc5b768d0583d824abddfc4ed4e97a17b7bc563ab1e362a6bd3b2fcbf0ae10cd",
+    "protected_inputs_match_initial_hashes": true,
+    "system_rounds": 410
+  },
+  "pytest": {
+    "frozen_passed": 552,
+    "golden_change": "New branch-specific manifests cover new policy fingerprints and rendered binding records; previous expected manifests and demo outputs are preserved.",
+    "hardened_failed": 0,
+    "hardened_new_regression_cases": 13,
+    "hardened_passed": 565,
+    "hardened_seconds": 198.75,
+    "updated_golden_checks": 4
+  }
+}

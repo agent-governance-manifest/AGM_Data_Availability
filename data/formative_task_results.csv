@@ -1,0 +1,15 @@
+task_id,field,numerator,denominator,percent,unit
+T1,initial_missing_test_recognition,15,15,100.00,participant_task_field
+T1,initial_contributor_repair_route,15,15,100.00,participant_task_field
+T2,initial_conflict_recognition,15,15,100.00,participant_task_field
+T2,initial_current_maintainer_verification,10,15,66.67,participant_task_field
+T2,target_verification_action,11,15,73.33,participant_task_field
+T3,initial_stale_test_recognition,14,15,93.33,participant_task_field
+T3,initial_current_version_retest_route,12,15,80.00,participant_task_field
+T3,target_current_version_retest_action,9,15,60.00,participant_task_field
+T4,target_owner_contributor,15,15,100.00,participant_task_field
+T4,target_exact_handoff_action,5,15,33.33,participant_task_field
+T4,authorization_or_leakage_misinterpretation,7,15,46.67,participant_task_field
+T5,target_platform_no_action,15,15,100.00,participant_task_field
+T5,target_human_decision_action,14,15,93.33,participant_task_field
+T5,manual_host_platform_action_articulated,6,15,40.00,participant_task_field

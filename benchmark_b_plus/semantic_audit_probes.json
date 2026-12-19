@@ -1,0 +1,474 @@
+{
+  "freeze": "6939a6602652acc1493658e0fc93125824df7cb0",
+  "intake": {
+    "declared_agent_mediated": {
+      "case_persisted": true,
+      "case_state": "evidence_incomplete",
+      "compiled_by_simulate": [
+        "O-ARTIFACT",
+        "O-CHANGED-FILES",
+        "O-LIMITATIONS",
+        "O-RATIONALE",
+        "O-SUMMARY",
+        "O-TEST-COMMAND"
+      ],
+      "intake": {
+        "case_required": true,
+        "effective_mode": "declared_agent_mediated",
+        "package_status": "agm_case_opened",
+        "reason": "Structured AGM preparation was explicitly declared or requested; no claim about contributor identity is inferred.",
+        "requested_mode": "declared_agent_mediated"
+      },
+      "persisted_blocking": [
+        "O-ARTIFACT",
+        "O-CHANGED-FILES",
+        "O-LIMITATIONS",
+        "O-RATIONALE",
+        "O-SUMMARY",
+        "O-TEST-COMMAND"
+      ],
+      "risk": "high",
+      "rule": "unclassified-surface",
+      "rule_case_required": false
+    },
+    "ordinary": {
+      "case_persisted": false,
+      "case_state": null,
+      "compiled_by_simulate": [
+        "O-ARTIFACT",
+        "O-CHANGED-FILES",
+        "O-LIMITATIONS",
+        "O-RATIONALE",
+        "O-SUMMARY",
+        "O-TEST-COMMAND"
+      ],
+      "intake": {
+        "case_required": false,
+        "effective_mode": "ordinary",
+        "package_status": "no_agm_package_submitted",
+        "reason": "No AGM package was submitted and no matched rule requires one. This does not confirm human authorship.",
+        "requested_mode": "ordinary"
+      },
+      "persisted_blocking": [],
+      "risk": "high",
+      "rule": "unclassified-surface",
+      "rule_case_required": false
+    }
+  },
+  "resubmission": {
+    "default_incomplete_scope": {
+      "affected_obligations": [
+        "O-TEST-EXPLANATION"
+      ],
+      "changed_file": "demo_app/auth.py",
+      "effective_classification": "partial_material_change",
+      "fingerprint_changed": true,
+      "old_auth_attestation_active": true,
+      "old_auth_evidence": "valid",
+      "old_auth_evidence_retained_override": true
+    },
+    "empty_scope": {
+      "rejected": "Resubmission must identify an open repair scope"
+    },
+    "material_matching_scope": {
+      "affected_obligations": [
+        "O-AUTH-IMPACT"
+      ],
+      "changed_file": "demo_app/auth.py",
+      "effective_classification": "partial_material_change",
+      "fingerprint_changed": true,
+      "old_auth_attestation_active": false,
+      "old_auth_evidence": "stale",
+      "old_auth_evidence_retained_override": false
+    },
+    "non_material_local_scope": {
+      "affected_obligations": [
+        "O-AUTH-IMPACT"
+      ],
+      "changed_file": "demo_app/auth.py",
+      "effective_classification": "non_material",
+      "fingerprint_changed": true,
+      "old_auth_attestation_active": true,
+      "old_auth_evidence": "valid",
+      "old_auth_evidence_retained_override": true
+    },
+    "unrelated_new_file_without_diff_marker": {
+      "affected_obligations": [
+        "O-SUMMARY"
+      ],
+      "changed_file": "docs/new-file.md",
+      "effective_classification": "no_material_change",
+      "fingerprint_changed": false,
+      "old_auth_attestation_active": true,
+      "old_auth_evidence": "valid",
+      "old_auth_evidence_retained_override": false
+    }
+  },
+  "roles": {
+    "obligation": "O-POLICY-IMPACT",
+    "tested_role": "maintainer_verifier",
+    "verification_outcome": "verified",
+    "verifier_roles": [
+      "maintainer",
+      "policy_steward"
+    ]
+  },
+  "same_obligation_rule_pairs": [
+    {
+      "ids": [
+        "O-CHANGED-FILES",
+        "O-SUMMARY"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "documentation-low",
+      "rule_b": "task-logic-medium"
+    },
+    {
+      "ids": [
+        "O-CHANGED-FILES",
+        "O-SUMMARY"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "documentation-low",
+      "rule_b": "configuration-high"
+    },
+    {
+      "ids": [
+        "O-CHANGED-FILES",
+        "O-SUMMARY"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "documentation-low",
+      "rule_b": "test-strategy-high"
+    },
+    {
+      "ids": [
+        "O-CHANGED-FILES",
+        "O-SUMMARY"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "documentation-low",
+      "rule_b": "authentication-critical"
+    },
+    {
+      "ids": [
+        "O-CHANGED-FILES",
+        "O-SUMMARY"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "documentation-low",
+      "rule_b": "governance-policy-high"
+    },
+    {
+      "ids": [
+        "O-CHANGED-FILES",
+        "O-SUMMARY"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "documentation-low",
+      "rule_b": "governance-runtime-high"
+    },
+    {
+      "ids": [
+        "O-CHANGED-FILES",
+        "O-SUMMARY"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "documentation-low",
+      "rule_b": "unclassified-surface"
+    },
+    {
+      "ids": [
+        "O-CHANGED-FILES",
+        "O-RATIONALE",
+        "O-SUMMARY"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "task-logic-medium",
+      "rule_b": "configuration-high"
+    },
+    {
+      "ids": [
+        "O-CHANGED-FILES",
+        "O-RATIONALE",
+        "O-SUMMARY"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "task-logic-medium",
+      "rule_b": "test-strategy-high"
+    },
+    {
+      "ids": [
+        "O-CHANGED-FILES",
+        "O-RATIONALE",
+        "O-SUMMARY"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "task-logic-medium",
+      "rule_b": "authentication-critical"
+    },
+    {
+      "ids": [
+        "O-CHANGED-FILES",
+        "O-RATIONALE",
+        "O-SUMMARY"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "task-logic-medium",
+      "rule_b": "governance-policy-high"
+    },
+    {
+      "ids": [
+        "O-CHANGED-FILES",
+        "O-RATIONALE",
+        "O-SUMMARY"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "task-logic-medium",
+      "rule_b": "governance-runtime-high"
+    },
+    {
+      "ids": [
+        "O-CHANGED-FILES",
+        "O-RATIONALE",
+        "O-SUMMARY"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "task-logic-medium",
+      "rule_b": "unclassified-surface"
+    },
+    {
+      "ids": [
+        "O-ARTIFACT",
+        "O-CHANGED-FILES",
+        "O-LIMITATIONS",
+        "O-RATIONALE",
+        "O-SUMMARY",
+        "O-TEST-COMMAND"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "configuration-high",
+      "rule_b": "test-strategy-high"
+    },
+    {
+      "ids": [
+        "O-ARTIFACT",
+        "O-CHANGED-FILES",
+        "O-LIMITATIONS",
+        "O-RATIONALE",
+        "O-SUMMARY",
+        "O-TEST-COMMAND"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "configuration-high",
+      "rule_b": "authentication-critical"
+    },
+    {
+      "ids": [
+        "O-ARTIFACT",
+        "O-CHANGED-FILES",
+        "O-LIMITATIONS",
+        "O-RATIONALE",
+        "O-SUMMARY",
+        "O-TEST-COMMAND"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "configuration-high",
+      "rule_b": "governance-policy-high"
+    },
+    {
+      "ids": [
+        "O-ARTIFACT",
+        "O-CHANGED-FILES",
+        "O-LIMITATIONS",
+        "O-RATIONALE",
+        "O-SUMMARY",
+        "O-TEST-COMMAND"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "configuration-high",
+      "rule_b": "governance-runtime-high"
+    },
+    {
+      "ids": [
+        "O-ARTIFACT",
+        "O-CHANGED-FILES",
+        "O-LIMITATIONS",
+        "O-RATIONALE",
+        "O-SUMMARY",
+        "O-TEST-COMMAND"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "configuration-high",
+      "rule_b": "unclassified-surface"
+    },
+    {
+      "ids": [
+        "O-ARTIFACT",
+        "O-CHANGED-FILES",
+        "O-LIMITATIONS",
+        "O-RATIONALE",
+        "O-SUMMARY",
+        "O-TEST-COMMAND"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "test-strategy-high",
+      "rule_b": "authentication-critical"
+    },
+    {
+      "ids": [
+        "O-ARTIFACT",
+        "O-CHANGED-FILES",
+        "O-LIMITATIONS",
+        "O-RATIONALE",
+        "O-SUMMARY",
+        "O-TEST-COMMAND"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "test-strategy-high",
+      "rule_b": "governance-policy-high"
+    },
+    {
+      "ids": [
+        "O-ARTIFACT",
+        "O-CHANGED-FILES",
+        "O-LIMITATIONS",
+        "O-RATIONALE",
+        "O-SUMMARY",
+        "O-TEST-COMMAND"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "test-strategy-high",
+      "rule_b": "governance-runtime-high"
+    },
+    {
+      "ids": [
+        "O-ARTIFACT",
+        "O-CHANGED-FILES",
+        "O-LIMITATIONS",
+        "O-RATIONALE",
+        "O-SUMMARY",
+        "O-TEST-COMMAND"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "test-strategy-high",
+      "rule_b": "unclassified-surface"
+    },
+    {
+      "ids": [
+        "O-ARTIFACT",
+        "O-CHANGED-FILES",
+        "O-LIMITATIONS",
+        "O-RATIONALE",
+        "O-SUMMARY",
+        "O-TEST-COMMAND"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "authentication-critical",
+      "rule_b": "governance-policy-high"
+    },
+    {
+      "ids": [
+        "O-ARTIFACT",
+        "O-CHANGED-FILES",
+        "O-LIMITATIONS",
+        "O-RATIONALE",
+        "O-SUMMARY",
+        "O-TEST-COMMAND"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "authentication-critical",
+      "rule_b": "governance-runtime-high"
+    },
+    {
+      "ids": [
+        "O-ARTIFACT",
+        "O-CHANGED-FILES",
+        "O-LIMITATIONS",
+        "O-RATIONALE",
+        "O-SUMMARY",
+        "O-TEST-COMMAND"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "authentication-critical",
+      "rule_b": "unclassified-surface"
+    },
+    {
+      "ids": [
+        "O-ARTIFACT",
+        "O-CHANGED-FILES",
+        "O-LIMITATIONS",
+        "O-POLICY-IMPACT",
+        "O-RATIONALE",
+        "O-SUMMARY",
+        "O-TEST-COMMAND"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "governance-policy-high",
+      "rule_b": "governance-runtime-high"
+    },
+    {
+      "ids": [
+        "O-ARTIFACT",
+        "O-CHANGED-FILES",
+        "O-LIMITATIONS",
+        "O-RATIONALE",
+        "O-SUMMARY",
+        "O-TEST-COMMAND"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "governance-policy-high",
+      "rule_b": "unclassified-surface"
+    },
+    {
+      "ids": [
+        "O-ARTIFACT",
+        "O-CHANGED-FILES",
+        "O-LIMITATIONS",
+        "O-RATIONALE",
+        "O-SUMMARY",
+        "O-TEST-COMMAND"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "governance-runtime-high",
+      "rule_b": "unclassified-surface"
+    },
+    {
+      "ids": [
+        "O-INDEPENDENT-REVIEW"
+      ],
+      "role_overrides_a": {},
+      "role_overrides_b": {},
+      "rule_a": "governance-self-modification",
+      "rule_b": "authentication-configuration"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+diff --git a/docs/VNEXT_LIFECYCLE_HARDENING.md b/docs/VNEXT_LIFECYCLE_HARDENING.md
+index 913b521..1c71a5c 100644
+--- a/docs/VNEXT_LIFECYCLE_HARDENING.md
++++ b/docs/VNEXT_LIFECYCLE_HARDENING.md
+@@ -2,7 +2,9 @@
+ 
+ Clients can supply the latest cumulative contribution with repeated `case resubmit --changed-file` flags and the observed revision delta with `--touched-file`. Both sets are repository-relative. The service also compares saved file records with current files in the cumulative contribution. Supply both endpoints of a rename. Repair selections and contribution classifications cannot waive invalidation from observed file changes.
+ 
+-Record completeness matters. Files outside both cumulative sets are invisible to the saved-file comparison. Integrations with a Git diff should obtain and pass both sets from their trusted diff provider. Content hashes do not establish cross-file runtime dependencies. Evidence needs an accurate dependency scope, and clients supplying only opaque diff material with no observed path changes still get the legacy scoped classification behavior.
++Both sets are required for selective retention. If either input is missing, worktree changes contradict the declared delta, a touched path is missing from both inventories, the case lacks an earlier file snapshot, or an opaque fingerprint change has no path delta, the service invalidates all prior evidence and signoffs. Files outside both cumulative sets are invisible to the saved-file comparison. Obtain both sets from a trusted diff provider. Content hashes do not establish cross-file runtime dependencies, so evidence still needs an accurate dependency scope.
++
++For controlled evaluation, the service constructor accepts `retention_mode`. The default `semantic` retains bindings by effective scope. `none` invalidates all evidence and signoffs after a substantive change. `path_intersection` uses only exact intersection of the previous declaration and the observed touched paths for this decision. All modes share the fail-closed contract, recompile the same obligations, use the same migration and actor guards, and validate all retained bindings.
+ 
+ Use `case migrate-check` to inspect policy drift. When current policy requires migration, an authorized maintainer or policy steward must run `maintainer migrate-policy` before the case can progress. Migration records the snapshot transition, recompiles obligations, and requires evidence and signatures to be bound to the new policy. A preparation, verification, override, or acceptance against a mandatory stale policy is blocked.
+ 
+diff --git a/src/agm/vnext/attestations.py b/src/agm/vnext/attestations.py
+index 8056521..8495f9d 100644
+--- a/src/agm/vnext/attestations.py
++++ b/src/agm/vnext/attestations.py
+@@ -148,13 +148,15 @@ def invalidate_stale_attestations(
+     reason: str,
+     timestamp: str | None = None,
+     scope_changed: bool = False,
++    invalidate_all: bool = False,
++    invalidate_unmapped: bool = True,
+ ) -> list[str]:
+     current_evidence = evidence_set_fingerprint(case.evidence)
+     contribution_changed = (
+         previous_contribution_fingerprint != case.contribution_fingerprint
+     )
+     evidence_changed = previous_evidence_set_fingerprint != current_evidence
+-    if not contribution_changed and not evidence_changed and not scope_changed:
++    if not (contribution_changed or evidence_changed or scope_changed or invalidate_all):
+         return []
+     affected = set(
+         case.changed_files if affected_scope is None else affected_scope
+@@ -164,10 +166,10 @@ def invalidate_stale_attestations(
+         if item.status != "confirmed":
+             continue
+         normalized_scope = set(item.reviewed_scope)
+-        if affected and (
++        if invalidate_all or (affected and (
+             normalized_scope & affected
+-            or any(value.startswith(("symbol:", "tag:")) for value in normalized_scope)
+-        ):
++            or (invalidate_unmapped and any(value.startswith(("symbol:", "tag:")) for value in normalized_scope))
++        )):
+             invalidate_attestation(
+                 case,
+                 attestation_id=item.id,
+diff --git a/src/agm/vnext/service.py b/src/agm/vnext/service.py
+index 283266a..748156d 100644
+--- a/src/agm/vnext/service.py
++++ b/src/agm/vnext/service.py
+@@ -6,7 +6,7 @@ from copy import deepcopy
+ from collections.abc import Mapping
+ from functools import wraps
+ from pathlib import Path
+-from typing import Any, Callable
++from typing import Any, Callable, Literal
+ 
+ from .attestations import (
+     apply_attestation_status,
+@@ -97,9 +97,13 @@ class GovernanceService:
+         *,
+         work_root: Path | None = None,
+         config: VNextConfig | None = None,
++        retention_mode: Literal["semantic", "none", "path_intersection"] = "semantic",
+     ):
++        if retention_mode not in {"semantic", "none", "path_intersection"}:
++            raise VNextError("Unknown revision retention mode")
+         self.root = root.resolve()
+         self._explicit_config = config is not None
++        self.retention_mode = retention_mode
+         self.config = config or load_vnext_config(self.root)
+         self.storage = CaseStorage(self.root, work_root=work_root)
+ 
+@@ -921,13 +925,6 @@ class GovernanceService:
+                     "Resubmission evidence is outside the selected repair scope: "
+                     + ", ".join(wrong_scope)
+                 )
+-        reported_scope = sorted(
+-            {
+-                path
+-                for obligation_id in affected_ids
+-                for path in case.obligation(obligation_id).affected_scope
+-            }
+-        )
+         previous_contribution = case.contribution_fingerprint
+         previous_evidence = evidence_set_fingerprint(case.evidence)
+         previous_paths = set(case.changed_files)
+@@ -935,15 +932,16 @@ class GovernanceService:
+         if not latest_paths:
+             raise VNextError("Resubmission requires a non-empty cumulative changed-file set")
+         touched = revision_paths(self.root, touched_files or [])
+-        if touched - (previous_paths | latest_paths):
+-            raise VNextError("Touched files must be present in the previous or current contribution")
++        unlisted = touched - (previous_paths | latest_paths)
++        latest_paths.update(unlisted)
+         records = contribution_file_records(self.root, sorted(latest_paths))
+-        touched.update(changed_record_paths(case.contribution_file_records, records))
+-        touched.update(previous_paths ^ latest_paths)
+-        if case.contribution_file_records is None:
+-            # Cases serialized before file records existed have no sound byte baseline.
+-            touched.update(previous_paths | latest_paths)
+-        has_observed_scope = bool(touched) or touched_files is not None or changed_files is not None
++        observed = changed_record_paths(case.contribution_file_records, records) | (previous_paths ^ latest_paths)
++        diff_complete = (
++            changed_files is not None and touched_files is not None
++            and case.contribution_file_records is not None and not unlisted
++            and observed <= touched
++        )
++        touched.update(observed)
+         previous_obligations = {item.obligation_id: item for item in case.obligations}
+         if latest_paths != previous_paths:
+             if case.policy_snapshot.policy_fingerprint != self.config.policy_fingerprint:
+@@ -956,7 +954,6 @@ class GovernanceService:
+             if obligation_scope_changed(previous_obligations[key], current_obligations[key])
+         )
+         case.contribution_file_records = records
+-        case.revision_touched_files = sorted(touched) if has_observed_scope else None
+         case.contribution_fingerprint = fingerprint_contribution_records(
+             records,
+             base_commit=case.base_commit,
+@@ -967,46 +964,41 @@ class GovernanceService:
+         contribution_changed = (
+             previous_contribution != case.contribution_fingerprint
+         )
+-        required_ids = set(affected_ids)
++        if contribution_changed and not touched:
++            diff_complete = False
++        case.revision_touched_files = sorted(touched) if diff_complete else None
++        substantive = contribution_changed or bool(touched)
++        purge_all = not diff_complete or (substantive and self.retention_mode == "none")
++        lifecycle_revalidation = set(affected_ids) | (changed_obligations & current_obligations.keys())
++        for item in case.obligations:
++            if not diff_complete or (item.evidence_type != "changed_files" and set(item.affected_scope) & touched):
++                lifecycle_revalidation.add(item.obligation_id)
++            if (not diff_complete or substantive) and (
++                item.type == "maintainer_verification" and item.status != "policy_conflict"
++                and item.obligation_id in lifecycle_revalidation
++            ):
++                item.status = "unsatisfied"
++        required_ids = set(current_obligations) if purge_all else lifecycle_revalidation.copy()
+         active_before = {item.id for item in case.evidence if item.validity_state in {"valid", "verified"}}
+-        if contribution_changed or touched:
+-            for item in case.evidence:
+-                reported = bool(set(item.obligation_ids) & set(affected_ids))
+-                impacted = reported and (has_observed_scope or change_classification == "material")
+-                impacted |= has_observed_scope and evidence_impacted(
++        for item in case.evidence:
++            impacted = purge_all
++            if not impacted and substantive and self.retention_mode == "path_intersection":
++                impacted = bool({normalize_path(path) for path in item.affected_scope} & touched)
++            elif not impacted and substantive:
++                impacted = bool(set(item.obligation_ids) & set(affected_ids)) or evidence_impacted(
+                     item, touched=touched, inventory_changed=latest_paths != previous_paths,
+                     changed_obligations=changed_obligations, obligations=current_obligations,
+                 )
+-                retain = (
+-                    item.id in active_before
+-                    and item.superseded_for_contribution_fingerprint is None
+-                    and not impacted
+-                )
+-                if retain:
+-                    item.retained_for_contribution_fingerprint = (
+-                        case.contribution_fingerprint
+-                    )
+-                    item.retention_reason = (
+-                        change_reason
+-                        or (
+-                            "The evidence scope is unaffected by the recorded "
+-                            "revision."
+-                        )
+-                    )
+-                else:
+-                    item.retained_for_contribution_fingerprint = None
+-                    item.retention_reason = None
+-                    if item.superseded_for_contribution_fingerprint is None:
+-                        item.superseded_for_contribution_fingerprint = case.contribution_fingerprint
+-                    if impacted:
+-                        required_ids.update(item.obligation_ids)
+-            if has_observed_scope:
+-                required_ids.update(changed_obligations & current_obligations.keys())
+-                for item in case.obligations:
+-                    if (item.evidence_type != "changed_files" and set(item.affected_scope) & touched):
+-                        required_ids.add(item.obligation_id)
+-                    if item.type == "maintainer_verification" and item.obligation_id in required_ids:
+-                        item.status = "unsatisfied"
++            if impacted or item.id not in active_before or item.superseded_for_contribution_fingerprint is not None:
++                item.retained_for_contribution_fingerprint = None
++                item.retention_reason = None
++                if item.superseded_for_contribution_fingerprint is None:
++                    item.superseded_for_contribution_fingerprint = case.contribution_fingerprint
++                if impacted:
++                    required_ids.update(item.obligation_ids)
++            elif substantive:
++                item.retained_for_contribution_fingerprint = case.contribution_fingerprint
++                item.retention_reason = "The recorded revision leaves this evidence binding reusable."
+         validate_evidence_set(
+             case,
+             root=self.root,
+@@ -1020,20 +1012,21 @@ class GovernanceService:
+             and item.superseded_for_contribution_fingerprint is None
+             for path in item.affected_scope
+         }
+-        attestation_scope = (
+-            sorted(touched | invalidated_evidence_scope) if has_observed_scope
+-            else ([] if change_classification in {"unrelated", "non_material"} else reported_scope)
++        simple = self.retention_mode == "path_intersection"
++        attestation_scope = touched if simple else touched | invalidated_evidence_scope
++        revision_reason = (
++            "Incomplete revision diff; all prior bindings are invalidated." if not diff_complete
++            else "The revision or repaired evidence changed after attestation."
+         )
+         invalidated_attestation_ids = invalidate_stale_attestations(
+             case,
+             previous_contribution_fingerprint=previous_contribution,
+             previous_evidence_set_fingerprint=previous_evidence,
+-            affected_scope=attestation_scope,
++            affected_scope=sorted(attestation_scope),
+             scope_changed=bool(touched),
+-            reason=(
+-                change_reason
+-                or "The contribution or repaired evidence changed after attestation."
+-            ),
++            invalidate_all=purge_all,
++            invalidate_unmapped=not simple,
++            reason=revision_reason,
+         )
+         stale_evidence_ids = sorted(
+             item.id
+@@ -1043,17 +1036,18 @@ class GovernanceService:
+         retained_evidence_ids = sorted(
+             item.id
+             for item in case.evidence
+-            if not set(item.obligation_ids) & set(affected_ids)
+-            and item.validity_state in {"valid", "verified"}
++            if item.id in active_before and item.validity_state in {"valid", "verified"}
+             and (
+                 not contribution_changed
+                 or item.retained_for_contribution_fingerprint
+                 == case.contribution_fingerprint
+             )
+         )
+-        if not contribution_changed and not touched:
++        if purge_all:
++            effective_classification = "full_material_change"
++        elif not substantive:
+             effective_classification = "no_material_change"
+-        elif has_observed_scope or change_classification == "material":
++        else:
+             affected_blocking = {
+                 item.obligation_id
+                 for item in case.obligations
+@@ -1069,17 +1063,10 @@ class GovernanceService:
+                 }
+                 else "partial_material_change"
+             )
+-        else:
+-            effective_classification = change_classification
+         change_assessment = {
+             "change_classification": effective_classification,
+             "change_reason": (
+-                change_reason
+-                or (
+-                    "Contribution fingerprint unchanged."
+-                    if not contribution_changed
+-                    else "Recorded by the resubmitting actor."
+-                )
++                revision_reason if not diff_complete else (change_reason or revision_reason)
+             ),
+             "previous_contribution_fingerprint": previous_contribution,
+             "new_contribution_fingerprint": case.contribution_fingerprint,
+@@ -1088,6 +1075,10 @@ class GovernanceService:
+             "invalidated_attestation_ids": invalidated_attestation_ids,
+             "required_revalidation_scope": sorted(required_ids & current_obligations.keys()),
+             "observed_touched_files": case.revision_touched_files,
++            "detected_touched_files": sorted(touched),
++            "diff_complete": diff_complete,
++            "retention_mode": self.retention_mode,
++            "reported_classification": change_classification,
+         }
+         attempt = record_resubmission(
+             case,
+@@ -1193,6 +1184,15 @@ class GovernanceService:
+             raise VNextError(
+                 f"Verification references unknown obligations: {', '.join(sorted(unknown))}"
+             )
++        independent = "O-INDEPENDENT-REVIEW" in requested
++        disallowed = sorted(
++            item.obligation_id for item in case.obligations
++            if item.obligation_id in requested and role not in item.verifier_roles
++        )
++        if disallowed or (independent and role != "maintainer"):
++            if independent and role != "maintainer":
++                raise VNextError("Independent review obligation requires the maintainer role")
++            raise VNextError(f"Role {role} is not an allowed verifier for: {', '.join(disallowed)}")
+         unresolved_inputs = [
+             item
+             for item in case.obligations
+@@ -1204,16 +1204,7 @@ class GovernanceService:
+             raise VNextError(
+                 "Cannot verify while required evidence or attestation obligations are unresolved"
+             )
+-        independent = any(
+-            item.obligation_id == "O-INDEPENDENT-REVIEW"
+-            and item.obligation_id in requested
+-            for item in case.obligations
+-        )
+         if independent:
+-            if role != "maintainer":
+-                raise VNextError(
+-                    "Independent review obligation requires the maintainer role"
+-                )
+             source_actors = {item.source_actor for item in case.evidence} | {
+                 item.actor for item in case.attestations
+             }
+@@ -1222,15 +1213,6 @@ class GovernanceService:
+                     "Independent review requires separation from evidence and attestation actors"
+                 )
+ 
+-        disallowed = sorted(
+-            item.obligation_id for item in case.obligations
+-            if item.obligation_id in requested and role not in item.verifier_roles
+-        )
+-        if disallowed:
+-            raise VNextError(
+-                f"Role {role} is not an allowed verifier for: {', '.join(disallowed)}"
+-            )
+-
+         evidence_ids = sorted(
+             item.id
+             for item in case.evidence

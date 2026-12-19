@@ -1,0 +1,9 @@
+column,dimension,positive,denominator,percent
+E,ai_use_policy_or_disclosure,25,50,50
+F,contributor_accountability_or_confirmation_cue,14,50,28
+G,evidence_obligation_for_ai_or_high_risk_changes,5,50,10
+H,risk_classification_for_contributions,5,50,10
+I,maintainer_facing_review_gate_or_support,13,50,26
+J,machine_readable_or_executable_ai_governability,7,50,14
+K,has_local_ai_governance_cue,27,50,54
+L,has_project_wide_ai_governability_manifest,0,50,0

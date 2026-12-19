@@ -1,0 +1,4 @@
+task,n,burden_mean,burden_median,burden_min,burden_max,ease_mean,ease_median,ease_min,ease_max,clarity_mean,clarity_median,clarity_min,clarity_max,agent_support_mean,agent_support_median,agent_support_min,agent_support_max,manageability_mean,manageability_median,manageability_min,manageability_max,acceptability_mean,acceptability_median,acceptability_min,acceptability_max,composite_mean
+A,15,2.333,2,1,4,5.667,6,4,7,5.867,6,5,7,6.0,6,5,7,6.0,6,5,7,6.067,6,6,7,5.92
+B,15,2.267,2,1,4,5.733,6,4,7,5.8,6,5,6,6.133,6,5,7,6.067,6,5,7,6.0,6,6,6,5.947
+C,15,2.2,2,1,4,5.8,6,4,7,5.933,6,5,7,6.067,6,5,7,6.133,6,5,7,6.067,6,6,7,6.0

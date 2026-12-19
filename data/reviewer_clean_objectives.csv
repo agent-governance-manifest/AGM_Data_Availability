@@ -1,0 +1,7 @@
+metric,condition,numerator,denominator,percent
+Exact project risk-label recovery,AGM,37,38,97.4
+Risk downgrading / under-classification,AGM,1,38,2.6
+Explicit governance-gate visibility,AGM,38,38,100.0
+Exact project risk-label recovery,ordinary,15,37,40.5
+Risk downgrading / under-classification,ordinary,22,37,59.5
+Explicit governance-gate visibility,ordinary,0,37,0.0

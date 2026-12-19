@@ -1,0 +1,28 @@
+{
+  "benchmark_selftests_passed": 13,
+  "combined_matrix_sha256": "a097763998f7c0882af6a30442580302c64ba5ddbd0bc1dae516608b9fc17a99",
+  "hardened_sha": "f237a7d94b730c9893a67ff36244b0cec04eb3ce",
+  "holdout_unchanged_after_lock": true,
+  "invariant_groups": 4,
+  "protected_inputs_match_initial_hashes": true,
+  "pytest_new_invariant_instances": 9,
+  "pytest_passed": 574,
+  "replays": {
+    "holdout_8": {
+      "byte_identical_after_replay": {
+        "benchmark_metrics_functional.json": "464fd45d80fc27d5b6bf6da02eae7f990eb1d38848613a7aa655f9ba71b27b60",
+        "benchmark_round_functional.json": "4ee16e20ea6c907a8c0829cda18fde00bcb15fd7c583b2c9e2215016a47ca28e"
+      },
+      "functional_hash": "a28ab6d87a29af98e18a8ead1a28b8ee02044dbddf97b97e3c51458bb55eb131",
+      "system_rounds": 110
+    },
+    "regression_30": {
+      "byte_identical_after_replay": {
+        "benchmark_metrics_functional.json": "9e0094ca83ad4cb4b7dcc631f46d38c65c4a975cea253f341f6b9c05e2be4b61",
+        "benchmark_round_functional.json": "31451f812179b8bb85d487a23c50ec5f1c994ffb68f0cc26580210ce063fcf1e"
+      },
+      "functional_hash": "da1a9e7cc57721fe0e5055e289fdccf575934fa94e6721d7fd52563af62b58ac",
+      "system_rounds": 410
+    }
+  }
+}

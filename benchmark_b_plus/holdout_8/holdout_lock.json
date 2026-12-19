@@ -1,0 +1,10 @@
+{
+  "engine_lock_file_sha256": "f3deb030df7c6d314a0601ac183eb3a57ee3c005e0b598a429c89b0910fa0fa3",
+  "hardened_sha": "f237a7d94b730c9893a67ff36244b0cec04eb3ce",
+  "locked_at_utc": "2026-12-19T13:32:03.505313+00:00",
+  "sha256": {
+    "holdout_8.json": "3d9a6ea7286d2044ff8507c97894bc5ca4c6e76cf8a5c4c95d6b132d025f17ab",
+    "holdout_ground_truth.json": "8bd12a992bbaf0d01b6560ca070a50adf3f01b4369aede23ab29572c6394d88f",
+    "holdout_ground_truth_summary.md": "a5bc4b17efec6fe3d0810dbb74fac8875f7efb390b12ff6ab3f8dfcabcc12ea3"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "benchmark_inputs": {
+    "path_mapping_rules.json": "667566658eab29a3a7dab27cf0e5bdbb2465982fcfe19058291c7362e4ffd32c",
+    "real_pr_18.json": "495b73f1ba4500beffef48fede3f5bf4c6c4cb29bb0d69f01f35e3f9db83fa3d",
+    "synthetic_12.json": "c58e4bcac42dd32c3f8155bd549b24a56353d70d348da5f8fa55c605d2110c64",
+    "trajectories_ground_truth.json": "04956af12af8524141aaca3251bf498bd0501158a6b10a76212bdd0ffbeb31f2"
+  }
+}

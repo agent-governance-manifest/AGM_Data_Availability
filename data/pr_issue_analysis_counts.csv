@@ -1,0 +1,5 @@
+measure,count,unit,source
+repository_sample,50,repository,repository sample
+pr_analytical_rows,23237,pull_request,processed pr_summary.csv
+issue_analytical_rows,19884,issue,processed issue_summary.csv
+pr_file_change_rows,157175,pr_file_change,processed pr_files.csv

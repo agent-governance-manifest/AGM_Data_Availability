@@ -1,0 +1,9 @@
+{
+  "commit": "f237a7d94b730c9893a67ff36244b0cec04eb3ce",
+  "holdout_lock_sha256": "9c087a42af821be4dc9ecf6a09300444dc93fc40a05f577e8c5ccb46397cd889",
+  "main_matrix_sha256": "a097763998f7c0882af6a30442580302c64ba5ddbd0bc1dae516608b9fc17a99",
+  "native_rounds": 208,
+  "output_cells": 24,
+  "reference_rounds": 208,
+  "residual_records": 41
+}

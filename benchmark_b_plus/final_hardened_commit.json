@@ -1,0 +1,31 @@
+{
+  "branch": "feat/vnext-hardened-lifecycle",
+  "commit_timestamp": "2026-12-19T21:31:11+08:00",
+  "constructor_parameter": "GovernanceService(retention_mode=...)",
+  "engine_source_sha256": {
+    "src/agm/vnext/attestations.py": "6dde2258e8db79a5692ba830bbaa035c3ddfabe7ee959f58435db0b76ebf0509",
+    "src/agm/vnext/revision.py": "9d3c0bf5f4a3af002a6803c4867118c7bd24478938bcd40688521d71dabf2d2f",
+    "src/agm/vnext/service.py": "cef532b485af8b57030f78aa70306b56dfdb8b7c4dbfe2a12f37e621bd648746"
+  },
+  "frozen_reference": "6939a6602652acc1493658e0fc93125824df7cb0",
+  "hardened_sha": "f237a7d94b730c9893a67ff36244b0cec04eb3ce",
+  "harness_source_sha256": {
+    "audit_evidence_history.py": "40f0816dd46d9c63fda7b70f478f6b4ee3a0a6ccf475fc1dce919c7d8c2a7e23",
+    "benchmark_systems.py": "bb875992b98b201347dfc4691eea1f63313c6f39ebeb6e84ec7236b756c8d33a",
+    "collect_public_prs.py": "a483a2d7ff6b6d08ca5b410f8e19a1d3d0980ca39aa61a4e6e2e6ec719a046c8",
+    "common.py": "d1d43b8d4217a038a18b454d6abd99770c9964efc0e27f6ef8b3b456ee944268",
+    "ground_truth_spec.py": "54b7d074848eaa51929abbdc75a0769215c53a6240defc8c95a1782ef6deaa71",
+    "lock_holdout.py": "cf33ac3f04e8b1088b9e0fcf53968ba854982ebebc529c0b9a84effe3f3dccbf",
+    "run_benchmark.py": "9690865e8408ff31a9dc2d730ae0b2b743da712d77c3fcebcdd24b2c62390f3f"
+  },
+  "locked_at_utc": "2026-12-19T13:31:31.884340+00:00",
+  "mode_mapping_sha256": "d809f24336054393a52efda0cbd0936998ddc304fed52ae01ecca4965f84ddbb",
+  "parent": "8ff642457b5916da920c0bd203559bcaabc12d4b",
+  "policy_tree": "ff6be4b4cc179b7bb64ddd0df97a11d158ba2333",
+  "retention_diff_sha256": "27b59c4aa73ecad78819fb298d140aa702cdff6a36f7a505c70ce412455f31e3",
+  "retention_modes": {
+    "agm_hardened_no_retention": "none",
+    "agm_hardened_path_intersection": "path_intersection",
+    "agm_vnext_hardened": "semantic"
+  }
+}

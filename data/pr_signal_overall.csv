@@ -1,0 +1,9 @@
+signal,count,n,pct
+ai_domain_keyword,9334,23237,40.16869647544864
+ai_contribution_provenance,1945,23237,8.370271549683695
+ai_provenance_has_strong_marker,1633,23237,7.027585316521065
+ai_provenance_weak_generated_by_only,1013,23237,4.359426776261996
+ai_contribution_provenance_conservative,1633,23237,7.027585316521065
+automation_bot_trace,1982,23237,8.52950036579593
+coding_agent_trace,1808,23237,7.780694581916771
+suspected_ai_trace,2124,23237,9.140594741145588

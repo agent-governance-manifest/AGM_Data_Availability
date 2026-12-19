@@ -1,0 +1,4 @@
+task,observations,strict_pass,strict_pass_rate_percent,risk_label_correct,gate_status_correct,maintainer_review_correct,contributor_confirmation_correct,core_governance_state_correct
+Task A,15,15,100.0,15,15,15,15,15
+Task B,15,14,93.3,15,15,15,15,15
+Task C,15,12,80.0,15,15,15,15,15

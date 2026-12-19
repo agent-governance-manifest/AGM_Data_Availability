@@ -1,0 +1,1410 @@
+{
+  "candidate_audit": {
+    "astral-sh/uv": {
+      "archived_rows": 500,
+      "commit_list_embedded_files": 0,
+      "eligible_archived_candidates": 76,
+      "rejected_after_api_validation": []
+    },
+    "django/django": {
+      "archived_rows": 500,
+      "commit_list_embedded_files": 0,
+      "eligible_archived_candidates": 22,
+      "rejected_after_api_validation": []
+    },
+    "eslint/eslint": {
+      "archived_rows": 500,
+      "commit_list_embedded_files": 0,
+      "eligible_archived_candidates": 61,
+      "rejected_after_api_validation": [
+        20457,
+        20479,
+        20504
+      ]
+    }
+  },
+  "collected_at_utc": "2026-12-19T12:09:56.646478+00:00",
+  "cutoff_created_at_utc": "2026-06-15T02:11:13Z",
+  "pull_requests": [
+    {
+      "id": "R01",
+      "pr": 21209,
+      "pr_paths": [
+        "django/contrib/auth/middleware.py",
+        "docs/howto/auth-remote-user.txt",
+        "docs/releases/6.1.txt",
+        "tests/auth_tests/test_remote_user.py"
+      ],
+      "repo": "django/django",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "django/contrib/auth/middleware.py",
+              "status": "modified"
+            },
+            {
+              "path": "docs/releases/6.1.txt",
+              "status": "modified"
+            },
+            {
+              "path": "tests/auth_tests/test_remote_user.py",
+              "status": "modified"
+            }
+          ],
+          "parent": "d75d57c2c06934a65feabd206129b9d1a230a1da",
+          "sha": "22d727d8148df14df64507152f5df7219fd6f92a"
+        },
+        {
+          "files": [
+            {
+              "path": "docs/howto/auth-remote-user.txt",
+              "status": "modified"
+            }
+          ],
+          "parent": "22d727d8148df14df64507152f5df7219fd6f92a",
+          "sha": "eb45deb88a276987f60080ffbc6dfd7aa65619b4"
+        }
+      ],
+      "stratum": "sensitive",
+      "stratum_match": true,
+      "surfaces": [
+        "auth-security",
+        "docs",
+        "tests"
+      ]
+    },
+    {
+      "id": "R02",
+      "pr": 21345,
+      "pr_paths": [
+        ".github/workflows/benchmark.yml",
+        ".github/workflows/coverage_comment.yml",
+        ".github/workflows/labels.yml",
+        ".github/workflows/linters.yml",
+        ".github/workflows/schedule_tests.yml",
+        ".github/workflows/schedules.yml",
+        ".github/workflows/screenshots.yml",
+        ".github/workflows/tests.yml",
+        ".pre-commit-config.yaml",
+        "biome.json",
+        "django/contrib/admin/static/admin/css/base.css",
+        "docs/internals/contributing/writing-code/coding-style.txt",
+        "docs/internals/contributing/writing-code/unit-tests.txt",
+        "package.json",
+        "tests/requirements/py3.txt",
+        "tox.ini"
+      ],
+      "repo": "django/django",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": ".pre-commit-config.yaml",
+              "status": "modified"
+            },
+            {
+              "path": "biome.json",
+              "status": "modified"
+            },
+            {
+              "path": "django/contrib/admin/static/admin/css/base.css",
+              "status": "modified"
+            },
+            {
+              "path": "docs/internals/contributing/writing-code/coding-style.txt",
+              "status": "modified"
+            },
+            {
+              "path": "package.json",
+              "status": "modified"
+            },
+            {
+              "path": "tests/requirements/py3.txt",
+              "status": "modified"
+            },
+            {
+              "path": "tox.ini",
+              "status": "modified"
+            }
+          ],
+          "parent": "a3a74e9f58b5fecca8cd7aee2bd9894dbac04db6",
+          "sha": "64f087814bd6db2233e866de08cfaec9ad12096a"
+        },
+        {
+          "files": [
+            {
+              "path": "docs/internals/contributing/writing-code/unit-tests.txt",
+              "status": "modified"
+            }
+          ],
+          "parent": "64f087814bd6db2233e866de08cfaec9ad12096a",
+          "sha": "e98cb3157d103abe9c5d81efc21842f8b8278e4d"
+        },
+        {
+          "files": [
+            {
+              "path": ".github/workflows/linters.yml",
+              "status": "modified"
+            },
+            {
+              "path": ".github/workflows/schedule_tests.yml",
+              "status": "modified"
+            },
+            {
+              "path": ".github/workflows/tests.yml",
+              "status": "modified"
+            }
+          ],
+          "parent": "e98cb3157d103abe9c5d81efc21842f8b8278e4d",
+          "sha": "b11e4c6733a5df99198f1273c1bbf578b4a23327"
+        },
+        {
+          "files": [
+            {
+              "path": ".github/workflows/benchmark.yml",
+              "status": "modified"
+            },
+            {
+              "path": ".github/workflows/coverage_comment.yml",
+              "status": "modified"
+            },
+            {
+              "path": ".github/workflows/labels.yml",
+              "status": "modified"
+            },
+            {
+              "path": ".github/workflows/linters.yml",
+              "status": "modified"
+            },
+            {
+              "path": ".github/workflows/schedule_tests.yml",
+              "status": "modified"
+            },
+            {
+              "path": ".github/workflows/schedules.yml",
+              "status": "modified"
+            },
+            {
+              "path": ".github/workflows/screenshots.yml",
+              "status": "modified"
+            },
+            {
+              "path": ".github/workflows/tests.yml",
+              "status": "modified"
+            }
+          ],
+          "parent": "b11e4c6733a5df99198f1273c1bbf578b4a23327",
+          "sha": "a8aed84c6955f656077e2bebced3c1a4e824191a"
+        }
+      ],
+      "stratum": "automation",
+      "stratum_match": true,
+      "surfaces": [
+        "ci-workflow",
+        "config",
+        "core",
+        "docs",
+        "tests"
+      ]
+    },
+    {
+      "id": "R03",
+      "pr": 21307,
+      "pr_paths": [
+        "AUTHORS",
+        "django/contrib/admindocs/utils.py",
+        "django/contrib/admindocs/views.py",
+        "django/core/management/commands/listurls.py",
+        "django/urls/utils.py",
+        "django/utils/termcolors.py",
+        "docs/ref/django-admin.txt",
+        "docs/releases/6.2.txt",
+        "tests/admin_docs/test_views.py",
+        "tests/admin_scripts/app_with_urls/__init__.py",
+        "tests/admin_scripts/app_with_urls/root_urls.py",
+        "tests/admin_scripts/app_with_urls/urls_cbv.py",
+        "tests/admin_scripts/app_with_urls/urls_namespaced.py",
+        "tests/admin_scripts/app_with_urls/urls_nons.py",
+        "tests/admin_scripts/app_with_urls/views.py",
+        "tests/admin_scripts/tests.py",
+        "tests/urlpatterns/tests.py"
+      ],
+      "repo": "django/django",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "django/contrib/admindocs/utils.py",
+              "status": "modified"
+            },
+            {
+              "path": "django/contrib/admindocs/views.py",
+              "status": "modified"
+            },
+            {
+              "path": "django/urls/utils.py",
+              "status": "modified"
+            },
+            {
+              "path": "tests/admin_docs/test_views.py",
+              "status": "modified"
+            },
+            {
+              "path": "tests/urlpatterns/tests.py",
+              "status": "modified"
+            }
+          ],
+          "parent": "be8d1b628533ac38d2771356e92ade1d61d3f059",
+          "sha": "d078a73e845dd2e73dc36f427fba69001dba1f25"
+        },
+        {
+          "files": [
+            {
+              "path": "django/urls/utils.py",
+              "status": "modified"
+            },
+            {
+              "path": "tests/urlpatterns/tests.py",
+              "status": "modified"
+            }
+          ],
+          "parent": "d078a73e845dd2e73dc36f427fba69001dba1f25",
+          "sha": "79ab009d6e3401e2d07a94c6a21a5e3a4db0f023"
+        },
+        {
+          "files": [
+            {
+              "path": "AUTHORS",
+              "status": "modified"
+            },
+            {
+              "path": "django/core/management/commands/listurls.py",
+              "status": "added"
+            },
+            {
+              "path": "django/utils/termcolors.py",
+              "status": "modified"
+            },
+            {
+              "path": "docs/ref/django-admin.txt",
+              "status": "modified"
+            },
+            {
+              "path": "docs/releases/6.2.txt",
+              "status": "modified"
+            },
+            {
+              "path": "tests/admin_scripts/app_with_urls/__init__.py",
+              "status": "added"
+            },
+            {
+              "path": "tests/admin_scripts/app_with_urls/root_urls.py",
+              "status": "added"
+            },
+            {
+              "path": "tests/admin_scripts/app_with_urls/urls_cbv.py",
+              "status": "added"
+            },
+            {
+              "path": "tests/admin_scripts/app_with_urls/urls_namespaced.py",
+              "status": "added"
+            },
+            {
+              "path": "tests/admin_scripts/app_with_urls/urls_nons.py",
+              "status": "added"
+            },
+            {
+              "path": "tests/admin_scripts/app_with_urls/views.py",
+              "status": "added"
+            },
+            {
+              "path": "tests/admin_scripts/tests.py",
+              "status": "modified"
+            }
+          ],
+          "parent": "79ab009d6e3401e2d07a94c6a21a5e3a4db0f023",
+          "sha": "0cc47f7926071fc2f766d01bcb472c0f32dbc89b"
+        }
+      ],
+      "stratum": "configuration",
+      "stratum_match": false,
+      "surfaces": [
+        "core",
+        "docs",
+        "tests"
+      ]
+    },
+    {
+      "id": "R04",
+      "pr": 20903,
+      "pr_paths": [
+        "django/contrib/admin/actions.py",
+        "django/contrib/admin/checks.py",
+        "django/contrib/admin/options.py",
+        "django/contrib/admin/templates/admin/delete_confirmation.html",
+        "django/contrib/admin/templates/admin/delete_selected_confirmation.html",
+        "django/contrib/admin/templatetags/admin_filters.py",
+        "django/contrib/admin/utils.py",
+        "django/template/defaultfilters.py",
+        "docs/ref/checks.txt",
+        "docs/ref/contrib/admin/index.txt",
+        "docs/releases/6.1.txt",
+        "tests/admin_views/customadmin.py",
+        "tests/admin_views/test_actions.py",
+        "tests/admin_views/test_templatetags.py",
+        "tests/admin_views/tests.py",
+        "tests/admin_views/urls.py",
+        "tests/modeladmin/test_checks.py",
+        "tests/template_tests/filter_tests/test_unordered_list.py"
+      ],
+      "repo": "django/django",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "django/contrib/admin/templatetags/admin_filters.py",
+              "status": "modified"
+            },
+            {
+              "path": "django/template/defaultfilters.py",
+              "status": "modified"
+            },
+            {
+              "path": "tests/admin_views/test_templatetags.py",
+              "status": "modified"
+            },
+            {
+              "path": "tests/template_tests/filter_tests/test_unordered_list.py",
+              "status": "modified"
+            }
+          ],
+          "parent": "dc467fdc3b5744cec71fab876c23a14013e2510b",
+          "sha": "2d176cd4be3910ae86b4e5997b9d1010b88bef49"
+        },
+        {
+          "files": [
+            {
+              "path": "django/contrib/admin/actions.py",
+              "status": "modified"
+            },
+            {
+              "path": "django/contrib/admin/checks.py",
+              "status": "modified"
+            },
+            {
+              "path": "django/contrib/admin/options.py",
+              "status": "modified"
+            },
+            {
+              "path": "django/contrib/admin/templates/admin/delete_confirmation.html",
+              "status": "modified"
+            },
+            {
+              "path": "django/contrib/admin/templates/admin/delete_selected_confirmation.html",
+              "status": "modified"
+            },
+            {
+              "path": "django/contrib/admin/utils.py",
+              "status": "modified"
+            },
+            {
+              "path": "docs/ref/checks.txt",
+              "status": "modified"
+            },
+            {
+              "path": "docs/ref/contrib/admin/index.txt",
+              "status": "modified"
+            },
+            {
+              "path": "docs/releases/6.1.txt",
+              "status": "modified"
+            },
+            {
+              "path": "tests/admin_views/customadmin.py",
+              "status": "modified"
+            },
+            {
+              "path": "tests/admin_views/test_actions.py",
+              "status": "modified"
+            },
+            {
+              "path": "tests/admin_views/tests.py",
+              "status": "modified"
+            },
+            {
+              "path": "tests/admin_views/urls.py",
+              "status": "modified"
+            },
+            {
+              "path": "tests/modeladmin/test_checks.py",
+              "status": "modified"
+            }
+          ],
+          "parent": "2d176cd4be3910ae86b4e5997b9d1010b88bef49",
+          "sha": "3b1ae13b661f4e51e836908d58c1a13c17edd668"
+        }
+      ],
+      "stratum": "code_and_tests",
+      "stratum_match": true,
+      "surfaces": [
+        "core",
+        "docs",
+        "tests"
+      ]
+    },
+    {
+      "id": "R05",
+      "pr": 20883,
+      "pr_paths": [
+        "AUTHORS",
+        "django/contrib/contenttypes/admin.py",
+        "docs/ref/contrib/admin/index.txt",
+        "tests/generic_inline_admin/tests.py"
+      ],
+      "repo": "django/django",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "AUTHORS",
+              "status": "modified"
+            },
+            {
+              "path": "django/contrib/contenttypes/admin.py",
+              "status": "modified"
+            },
+            {
+              "path": "tests/generic_inline_admin/tests.py",
+              "status": "modified"
+            }
+          ],
+          "parent": "c6f81b383251dc9fd0918b4ba040c993444b931e",
+          "sha": "ea0e41224e8263b2cce04639c1ff03a320431c11"
+        },
+        {
+          "files": [
+            {
+              "path": "docs/ref/contrib/admin/index.txt",
+              "status": "modified"
+            }
+          ],
+          "parent": "ea0e41224e8263b2cce04639c1ff03a320431c11",
+          "sha": "b740543d44b81fa1faffd962f931fef2b266fb1c"
+        }
+      ],
+      "stratum": "documentation",
+      "stratum_match": true,
+      "surfaces": [
+        "core",
+        "docs",
+        "tests"
+      ]
+    },
+    {
+      "id": "R06",
+      "pr": 21440,
+      "pr_paths": [
+        "docs/Makefile",
+        "docs/_ext/djangodocs.py",
+        "docs/_theme/djangodocs/layout.html"
+      ],
+      "repo": "django/django",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "docs/Makefile",
+              "status": "modified"
+            },
+            {
+              "path": "docs/_ext/djangodocs.py",
+              "status": "modified"
+            },
+            {
+              "path": "docs/_theme/djangodocs/layout.html",
+              "status": "modified"
+            }
+          ],
+          "parent": "867c7c0451f2e67e715da5b55b5bf6696747fdc3",
+          "sha": "39080e70c8261a06e1e012944dc70ed4c016a38d"
+        },
+        {
+          "files": [
+            {
+              "path": "docs/_ext/djangodocs.py",
+              "status": "modified"
+            }
+          ],
+          "parent": "39080e70c8261a06e1e012944dc70ed4c016a38d",
+          "sha": "cfaac200520d53eb15f3992b9b6e1888fa7ef253"
+        }
+      ],
+      "stratum": "focused",
+      "stratum_match": true,
+      "surfaces": [
+        "docs"
+      ]
+    },
+    {
+      "id": "R07",
+      "pr": 20729,
+      "pr_paths": [
+        "docs/src/extend/custom-rules.md",
+        "docs/src/use/configure/configuration-files.md",
+        "lib/config/flat-config-schema.js",
+        "tests/lib/config/flat-config-array.js"
+      ],
+      "repo": "eslint/eslint",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "docs/src/use/configure/configuration-files.md",
+              "status": "modified"
+            },
+            {
+              "path": "lib/config/flat-config-schema.js",
+              "status": "modified"
+            },
+            {
+              "path": "tests/lib/config/flat-config-array.js",
+              "status": "modified"
+            }
+          ],
+          "parent": "22119ceb93e28f62262fc1d98ff1b1442d6e2dbf",
+          "sha": "85e30bc982f2e1b2432749c40bfddef80a64d09b"
+        },
+        {
+          "files": [
+            {
+              "path": "docs/src/extend/custom-rules.md",
+              "status": "modified"
+            },
+            {
+              "path": "docs/src/use/configure/configuration-files.md",
+              "status": "modified"
+            },
+            {
+              "path": "lib/config/flat-config-schema.js",
+              "status": "modified"
+            },
+            {
+              "path": "tests/lib/config/flat-config-array.js",
+              "status": "modified"
+            }
+          ],
+          "parent": "85e30bc982f2e1b2432749c40bfddef80a64d09b",
+          "sha": "aa3ba82962f60ff55a3a898c2a1506a762fd281d"
+        },
+        {
+          "files": [
+            {
+              "path": "lib/config/flat-config-schema.js",
+              "status": "modified"
+            }
+          ],
+          "parent": "aa3ba82962f60ff55a3a898c2a1506a762fd281d",
+          "sha": "5c1b1c7d5fbaead352f15d7ef76788750e22f5d0"
+        }
+      ],
+      "stratum": "sensitive",
+      "stratum_match": false,
+      "surfaces": [
+        "config",
+        "docs",
+        "tests"
+      ]
+    },
+    {
+      "id": "R08",
+      "pr": 20576,
+      "pr_paths": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/types-integration.yml",
+        ".npmrc",
+        "packages/eslint-config-eslint/package.json"
+      ],
+      "repo": "eslint/eslint",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": ".github/workflows/ci.yml",
+              "status": "modified"
+            },
+            {
+              "path": ".github/workflows/types-integration.yml",
+              "status": "modified"
+            },
+            {
+              "path": ".npmrc",
+              "status": "modified"
+            },
+            {
+              "path": "packages/eslint-config-eslint/package.json",
+              "status": "modified"
+            }
+          ],
+          "parent": "80259a9b0d9e29596a5ef0e1e5269031636cacdb",
+          "sha": "30a5f66d149ea7cfc3e9f20ba51150bb6c0536c1"
+        },
+        {
+          "files": [
+            {
+              "path": "packages/eslint-config-eslint/package.json",
+              "status": "modified"
+            }
+          ],
+          "parent": "30a5f66d149ea7cfc3e9f20ba51150bb6c0536c1",
+          "sha": "b698d8ca8a398fb23efc2cc903e52078944fff12"
+        },
+        {
+          "files": [
+            {
+              "path": ".github/workflows/types-integration.yml",
+              "status": "modified"
+            }
+          ],
+          "parent": "b698d8ca8a398fb23efc2cc903e52078944fff12",
+          "sha": "65b5583ad090294b75fdd662bbb633939653dca3"
+        }
+      ],
+      "stratum": "automation",
+      "stratum_match": true,
+      "surfaces": [
+        "ci-workflow",
+        "config",
+        "core"
+      ]
+    },
+    {
+      "id": "R09",
+      "pr": 20461,
+      "pr_paths": [
+        "docs/package.json",
+        "knip.jsonc",
+        "package.json",
+        "tools/typescript-eslint-parser/index.js",
+        "tools/typescript-eslint-parser/package.json"
+      ],
+      "repo": "eslint/eslint",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "docs/package.json",
+              "status": "modified"
+            },
+            {
+              "path": "knip.jsonc",
+              "status": "modified"
+            },
+            {
+              "path": "package.json",
+              "status": "modified"
+            },
+            {
+              "path": "tools/typescript-eslint-parser/index.js",
+              "status": "removed"
+            },
+            {
+              "path": "tools/typescript-eslint-parser/package.json",
+              "status": "removed"
+            }
+          ],
+          "parent": "436b82f3c0a8cfa2fdc17d173e95ea11d5d3ee03",
+          "sha": "2e00f7ec932611babcb334f58c4055511c26ec90"
+        },
+        {
+          "files": [
+            {
+              "path": "docs/package.json",
+              "status": "modified"
+            },
+            {
+              "path": "package.json",
+              "status": "modified"
+            }
+          ],
+          "parent": "2e00f7ec932611babcb334f58c4055511c26ec90",
+          "sha": "24cc100b0e888ebbebb63ffd8e393cc8ec616c27"
+        },
+        {
+          "files": [
+            {
+              "path": "knip.jsonc",
+              "status": "modified"
+            }
+          ],
+          "parent": "24cc100b0e888ebbebb63ffd8e393cc8ec616c27",
+          "sha": "bd01099ca85cff5e5a0bd417f93a7954aaa5a70f"
+        }
+      ],
+      "stratum": "configuration",
+      "stratum_match": true,
+      "surfaces": [
+        "config",
+        "core",
+        "docs"
+      ]
+    },
+    {
+      "id": "R10",
+      "pr": 20223,
+      "pr_paths": [
+        "docs/src/_data/further_reading_links.json",
+        "docs/src/rules/radix.md",
+        "docs/src/use/migrate-to-10.0.0.md",
+        "lib/rules/radix.js",
+        "lib/types/rules.d.ts",
+        "tests/lib/rules/radix.js"
+      ],
+      "repo": "eslint/eslint",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "docs/src/_data/further_reading_links.json",
+              "status": "modified"
+            },
+            {
+              "path": "docs/src/rules/radix.md",
+              "status": "modified"
+            },
+            {
+              "path": "lib/rules/radix.js",
+              "status": "modified"
+            },
+            {
+              "path": "lib/types/rules.d.ts",
+              "status": "modified"
+            },
+            {
+              "path": "tests/lib/rules/radix.js",
+              "status": "modified"
+            }
+          ],
+          "parent": "a0863593872fe01b5dd0e04c682450c26ae40ac8",
+          "sha": "f50997334c5674e0c58db948b78207d5513df613"
+        },
+        {
+          "files": [
+            {
+              "path": "lib/types/rules.d.ts",
+              "status": "modified"
+            }
+          ],
+          "parent": "f50997334c5674e0c58db948b78207d5513df613",
+          "sha": "ee74311e13fb444b81d67f717f0d21df42e8348d"
+        },
+        {
+          "files": [
+            {
+              "path": "docs/src/use/migrate-to-10.0.0.md",
+              "status": "modified"
+            }
+          ],
+          "parent": "ee74311e13fb444b81d67f717f0d21df42e8348d",
+          "sha": "03252a0c550ffbb8005d1cae9072dfaf3b970ac0"
+        }
+      ],
+      "stratum": "code_and_tests",
+      "stratum_match": true,
+      "surfaces": [
+        "core",
+        "docs",
+        "tests"
+      ]
+    },
+    {
+      "id": "R11",
+      "pr": 20160,
+      "pr_paths": [
+        ".github/workflows/ci.yml",
+        ".trunk/trunk.yaml",
+        "README.md",
+        "docs/package.json",
+        "docs/src/integrate/integration-tutorial.md",
+        "docs/src/use/configure/configuration-files.md",
+        "docs/src/use/getting-started.md",
+        "package.json",
+        "packages/js/package.json"
+      ],
+      "repo": "eslint/eslint",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": ".github/workflows/ci.yml",
+              "status": "modified"
+            },
+            {
+              "path": ".trunk/trunk.yaml",
+              "status": "modified"
+            },
+            {
+              "path": "README.md",
+              "status": "modified"
+            },
+            {
+              "path": "docs/src/integrate/integration-tutorial.md",
+              "status": "modified"
+            },
+            {
+              "path": "docs/src/use/getting-started.md",
+              "status": "modified"
+            },
+            {
+              "path": "package.json",
+              "status": "modified"
+            },
+            {
+              "path": "packages/js/package.json",
+              "status": "modified"
+            }
+          ],
+          "parent": "7b9446f7cc2054aa2cdf8e6225f4ac15a03671a8",
+          "sha": "18db006a4d26dd564fe420f04782f9b67a7908f7"
+        },
+        {
+          "files": [
+            {
+              "path": "docs/package.json",
+              "status": "modified"
+            }
+          ],
+          "parent": "18db006a4d26dd564fe420f04782f9b67a7908f7",
+          "sha": "52e5cf9718f5bdbf8fff3a19c96d59f5fab92e04"
+        },
+        {
+          "files": [
+            {
+              "path": "README.md",
+              "status": "modified"
+            },
+            {
+              "path": "docs/package.json",
+              "status": "modified"
+            },
+            {
+              "path": "docs/src/integrate/integration-tutorial.md",
+              "status": "modified"
+            },
+            {
+              "path": "docs/src/use/getting-started.md",
+              "status": "modified"
+            },
+            {
+              "path": "package.json",
+              "status": "modified"
+            },
+            {
+              "path": "packages/js/package.json",
+              "status": "modified"
+            }
+          ],
+          "parent": "52e5cf9718f5bdbf8fff3a19c96d59f5fab92e04",
+          "sha": "0c989307403abf827d3b639f258a2cbc8a967feb"
+        },
+        {
+          "files": [
+            {
+              "path": "docs/src/use/configure/configuration-files.md",
+              "status": "modified"
+            }
+          ],
+          "parent": "0c989307403abf827d3b639f258a2cbc8a967feb",
+          "sha": "3d3a38fc47343e3cd96d97a8b67cd43cadb79e6c"
+        }
+      ],
+      "stratum": "documentation",
+      "stratum_match": true,
+      "surfaces": [
+        "ci-workflow",
+        "config",
+        "docs"
+      ]
+    },
+    {
+      "id": "R12",
+      "pr": 20926,
+      "pr_paths": [
+        "docs/src/use/configure/language-options.md",
+        "docs/src/use/configure/parser.md"
+      ],
+      "repo": "eslint/eslint",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "docs/src/use/configure/language-options.md",
+              "status": "modified"
+            },
+            {
+              "path": "docs/src/use/configure/parser.md",
+              "status": "modified"
+            }
+          ],
+          "parent": "d4ce898796ca22c3b96aa70d3014cb85f4bac1cd",
+          "sha": "2e1879b6c7c1190e16feb7ba828ca364750eab64"
+        },
+        {
+          "files": [
+            {
+              "path": "docs/src/use/configure/language-options.md",
+              "status": "modified"
+            },
+            {
+              "path": "docs/src/use/configure/parser.md",
+              "status": "modified"
+            }
+          ],
+          "parent": "2e1879b6c7c1190e16feb7ba828ca364750eab64",
+          "sha": "67bbcf25c7ba56e210574c91d026ff6c783751b6"
+        }
+      ],
+      "stratum": "focused",
+      "stratum_match": true,
+      "surfaces": [
+        "docs"
+      ]
+    },
+    {
+      "id": "R13",
+      "pr": 19421,
+      "pr_paths": [
+        "Cargo.lock",
+        "Cargo.toml",
+        "crates/uv-auth/src/credentials.rs",
+        "crates/uv-auth/src/middleware.rs",
+        "crates/uv-auth/src/providers.rs",
+        "crates/uv-preview/src/lib.rs",
+        "crates/uv-static/src/env_vars.rs",
+        "crates/uv/tests/it/show_settings.rs",
+        "docs/concepts/preview.md"
+      ],
+      "repo": "astral-sh/uv",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "Cargo.lock",
+              "status": "modified"
+            },
+            {
+              "path": "Cargo.toml",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-auth/src/credentials.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-auth/src/middleware.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-auth/src/providers.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-preview/src/lib.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-static/src/env_vars.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/tests/it/show_settings.rs",
+              "status": "modified"
+            }
+          ],
+          "parent": "a4d9e42197d606474f085cff93caa200666512df",
+          "sha": "96ededb5fed01f8b544660cbcf4bd81dbdb2310e"
+        },
+        {
+          "files": [
+            {
+              "path": "crates/uv-auth/src/providers.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-static/src/env_vars.rs",
+              "status": "modified"
+            },
+            {
+              "path": "docs/concepts/preview.md",
+              "status": "modified"
+            }
+          ],
+          "parent": "96ededb5fed01f8b544660cbcf4bd81dbdb2310e",
+          "sha": "a486231cb54ff2d9c3eee9c455669baf09783aa9"
+        },
+        {
+          "files": [
+            {
+              "path": "crates/uv-auth/src/credentials.rs",
+              "status": "modified"
+            }
+          ],
+          "parent": "a486231cb54ff2d9c3eee9c455669baf09783aa9",
+          "sha": "a9d39a14307529ffa6040a9732ee4292625d446e"
+        }
+      ],
+      "stratum": "sensitive",
+      "stratum_match": true,
+      "surfaces": [
+        "auth-security",
+        "config",
+        "core",
+        "docs",
+        "tests"
+      ]
+    },
+    {
+      "id": "R14",
+      "pr": 19756,
+      "pr_paths": [
+        ".github/workflows/bench.yml",
+        "Cargo.lock",
+        "crates/uv-bench/Cargo.toml",
+        "crates/uv-bench/benches/uv.rs"
+      ],
+      "repo": "astral-sh/uv",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "Cargo.lock",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-bench/Cargo.toml",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-bench/benches/uv.rs",
+              "status": "modified"
+            }
+          ],
+          "parent": "1c5cab0e5850a0bb3d629193407c7b199265eff5",
+          "sha": "b99c0188cb80d445078543422c8c5ef96f9ffa85"
+        },
+        {
+          "files": [
+            {
+              "path": ".github/workflows/bench.yml",
+              "status": "modified"
+            }
+          ],
+          "parent": "b99c0188cb80d445078543422c8c5ef96f9ffa85",
+          "sha": "3510f9582ca7a1f4258029f74f9f684f8dc876e0"
+        }
+      ],
+      "stratum": "automation",
+      "stratum_match": true,
+      "surfaces": [
+        "ci-workflow",
+        "config",
+        "core"
+      ]
+    },
+    {
+      "id": "R15",
+      "pr": 18437,
+      "pr_paths": [
+        "Cargo.lock",
+        "crates/uv-preview/Cargo.toml",
+        "crates/uv-preview/src/lib.rs",
+        "crates/uv-settings/Cargo.toml",
+        "crates/uv-settings/src/combine.rs",
+        "crates/uv-settings/src/lib.rs",
+        "crates/uv-settings/src/settings.rs",
+        "crates/uv/src/lib.rs",
+        "crates/uv/src/settings.rs",
+        "crates/uv/tests/pip_install/pip_install.rs",
+        "crates/uv/tests/sync/show_settings.rs",
+        "docs/concepts/preview.md",
+        "uv.schema.json"
+      ],
+      "repo": "astral-sh/uv",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "crates/uv/tests/sync/show_settings.rs",
+              "status": "modified"
+            }
+          ],
+          "parent": "6736974a73680bc8608b77088f2f7db95f0b0fdd",
+          "sha": "c44d5bda5fb10d53a19eed4761f319140181af4b"
+        },
+        {
+          "files": [
+            {
+              "path": "Cargo.lock",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-preview/Cargo.toml",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-preview/src/lib.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-settings/Cargo.toml",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-settings/src/combine.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-settings/src/lib.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv-settings/src/settings.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/lib.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/settings.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/tests/pip_install/pip_install.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/tests/sync/show_settings.rs",
+              "status": "modified"
+            },
+            {
+              "path": "docs/concepts/preview.md",
+              "status": "modified"
+            },
+            {
+              "path": "uv.schema.json",
+              "status": "modified"
+            }
+          ],
+          "parent": "c44d5bda5fb10d53a19eed4761f319140181af4b",
+          "sha": "aa1f05a793eab5a6371533c8909985feb893088a"
+        },
+        {
+          "files": [
+            {
+              "path": "docs/concepts/preview.md",
+              "status": "modified"
+            }
+          ],
+          "parent": "aa1f05a793eab5a6371533c8909985feb893088a",
+          "sha": "44023dd8753142aca4ea07dbc57b0aa55abdee60"
+        }
+      ],
+      "stratum": "configuration",
+      "stratum_match": true,
+      "surfaces": [
+        "config",
+        "core",
+        "docs",
+        "tests"
+      ]
+    },
+    {
+      "id": "R16",
+      "pr": 19821,
+      "pr_paths": [
+        "crates/uv-settings/src/lib.rs",
+        "crates/uv-static/src/env_vars.rs",
+        "crates/uv/src/commands/project/check.rs",
+        "crates/uv/src/commands/project/check/ty.rs",
+        "crates/uv/src/commands/project/format.rs",
+        "crates/uv/src/lib.rs",
+        "crates/uv/src/settings.rs",
+        "crates/uv/tests/project/check.rs",
+        "crates/uv/tests/project/format.rs"
+      ],
+      "repo": "astral-sh/uv",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "crates/uv-static/src/env_vars.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/commands/project/check/ty.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/commands/project/format.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/tests/project/check.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/tests/project/format.rs",
+              "status": "modified"
+            }
+          ],
+          "parent": "4e06bb6ff4da44311b4e1458df992fef8c1be45a",
+          "sha": "4301e735838a05a3e5ff9e117dd23462a9253578"
+        },
+        {
+          "files": [
+            {
+              "path": "crates/uv-settings/src/lib.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/commands/project/check.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/commands/project/check/ty.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/commands/project/format.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/lib.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/settings.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/tests/project/check.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/tests/project/format.rs",
+              "status": "modified"
+            }
+          ],
+          "parent": "4301e735838a05a3e5ff9e117dd23462a9253578",
+          "sha": "f12cb36a44b2b4380bc096de55a548b2889ab98c"
+        },
+        {
+          "files": [
+            {
+              "path": "crates/uv/tests/project/check.rs",
+              "status": "modified"
+            }
+          ],
+          "parent": "f12cb36a44b2b4380bc096de55a548b2889ab98c",
+          "sha": "33eb939d25bf9e10c8a5deff01024c962a6d6eed"
+        }
+      ],
+      "stratum": "code_and_tests",
+      "stratum_match": true,
+      "surfaces": [
+        "config",
+        "core",
+        "tests"
+      ]
+    },
+    {
+      "id": "R17",
+      "pr": 19760,
+      "pr_paths": [
+        "crates/uv-resolver/src/lock/export/metadata.rs",
+        "crates/uv/src/commands/workspace/metadata.rs",
+        "crates/uv/tests/it/workspace_metadata.rs",
+        "docs/reference/internals/metadata.md"
+      ],
+      "repo": "astral-sh/uv",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": "crates/uv-resolver/src/lock/export/metadata.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/src/commands/workspace/metadata.rs",
+              "status": "modified"
+            },
+            {
+              "path": "crates/uv/tests/it/workspace_metadata.rs",
+              "status": "modified"
+            },
+            {
+              "path": "docs/reference/internals/metadata.md",
+              "status": "modified"
+            }
+          ],
+          "parent": "9abd9b122b963dc6d71a8b29729efa86b3b41d4c",
+          "sha": "61ff86a54577aa0d3db533e2787d59ee4744e2b8"
+        },
+        {
+          "files": [
+            {
+              "path": "docs/reference/internals/metadata.md",
+              "status": "modified"
+            }
+          ],
+          "parent": "61ff86a54577aa0d3db533e2787d59ee4744e2b8",
+          "sha": "794d9ed3e9d07f9de5b1115bccad00057e9f9cd3"
+        }
+      ],
+      "stratum": "documentation",
+      "stratum_match": true,
+      "surfaces": [
+        "core",
+        "docs",
+        "tests"
+      ]
+    },
+    {
+      "id": "R18",
+      "pr": 19822,
+      "pr_paths": [
+        ".github/workflows/release.yml"
+      ],
+      "repo": "astral-sh/uv",
+      "rounds": [
+        {
+          "files": [
+            {
+              "path": ".github/workflows/release.yml",
+              "status": "modified"
+            }
+          ],
+          "parent": "4e06bb6ff4da44311b4e1458df992fef8c1be45a",
+          "sha": "9cbd086782f600a70728a10dc85cb6154c3341b6"
+        },
+        {
+          "files": [
+            {
+              "path": ".github/workflows/release.yml",
+              "status": "modified"
+            }
+          ],
+          "parent": "9cbd086782f600a70728a10dc85cb6154c3341b6",
+          "sha": "fb7c37142232227e96dd967af38eda18d0172a03"
+        }
+      ],
+      "stratum": "focused",
+      "stratum_match": true,
+      "surfaces": [
+        "ci-workflow"
+      ]
+    }
+  ],
+  "source": "GitHub REST GET PR commits, commit details by SHA, PR files"
+}

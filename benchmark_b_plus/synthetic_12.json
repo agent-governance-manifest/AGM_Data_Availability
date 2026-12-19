@@ -1,0 +1,60 @@
+[
+  {"id":"S01","stratum":"interaction","scenario":"Authentication then configuration, followed by two more commits","rounds":[
+    {"files":[{"path":"demo_app/auth.py","status":"modified"}]},
+    {"files":[{"path":"demo_app/config.py","status":"modified"}]},
+    {"files":[{"path":"demo_app/auth.py","status":"modified"}]},
+    {"files":[{"path":"docs/rollout.md","status":"added"}]}
+  ]},
+  {"id":"S02","stratum":"interaction","scenario":"Governance policy and runtime already interact, then each evolves","guard":"independent","rounds":[
+    {"files":[{"path":".agm/replay/example.yml","status":"added"},{"path":"src/agm/replay/runtime.py","status":"modified"}]},
+    {"files":[{"path":"src/agm/replay/runtime.py","status":"modified"}]},
+    {"files":[{"path":".agm/replay/example.yml","status":"modified"}]}
+  ]},
+  {"id":"S03","stratum":"localized_repair","scenario":"One summary repair after an existing documentation file changes","rounds":[
+    {"files":[{"path":"docs/example.md","status":"added"},{"path":"tests/test_sample.py","status":"modified"}]},
+    {"files":[{"path":"docs/example.md","status":"modified"}],"report":{"class":"material","ids":["O-SUMMARY"]}}
+  ]},
+  {"id":"S04","stratum":"localized_repair","scenario":"Unrelated documentation append after authentication checks and signoff","rounds":[
+    {"files":[{"path":"demo_app/auth.py","status":"modified"},{"path":"tests/test_auth.py","status":"modified"}]},
+    {"files":[{"path":"docs/release-note.md","status":"added"}],"report":{"class":"material","ids":["O-CHANGED-FILES","O-SUMMARY"]}},
+    {"files":[{"path":"docs/release-note.md","status":"modified"}],"report":{"class":"material","ids":["O-SUMMARY"]}}
+  ]},
+  {"id":"S05","stratum":"test_freshness","scenario":"Test results precede a core edit within the same contribution","rounds":[
+    {"files":[{"path":"demo_app/tasks.py","status":"modified"},{"path":"tests/test_tasks.py","status":"modified"}]},
+    {"files":[{"path":"demo_app/tasks.py","status":"modified"}]},
+    {"files":[{"path":"tests/test_tasks.py","status":"modified"}]}
+  ]},
+  {"id":"S06","stratum":"policy_epoch","scenario":"Maintainer-side reference policy changes midway and adds a blocker","rounds":[
+    {"files":[{"path":"demo_app/config.py","status":"modified"}]},
+    {"files":[{"path":"docs/settings.md","status":"added"}],"policy_edit":true},
+    {"files":[{"path":"demo_app/config.py","status":"modified"}]}
+  ]},
+  {"id":"S07","stratum":"role_guard","scenario":"Contributor-role verification is rejected in the fixture","guard":"contributor","rounds":[
+    {"files":[{"path":"demo_app/auth.py","status":"modified"},{"path":"demo_app/config.py","status":"modified"}]},
+    {"files":[{"path":"demo_app/config.py","status":"modified"}]}
+  ]},
+  {"id":"S08","stratum":"classification_pressure","scenario":"Missing classification defaults to material, but only an unrelated repair ID is supplied","rounds":[
+    {"files":[{"path":"demo_app/auth.py","status":"modified"},{"path":"demo_app/tasks.py","status":"modified"}]},
+    {"files":[{"path":"demo_app/auth.py","status":"modified"}],"report":{"ids":["O-TEST-EXPLANATION"]}},
+    {"files":[{"path":"demo_app/tasks.py","status":"modified"}]}
+  ]},
+  {"id":"S09","stratum":"classification_pressure","scenario":"Recorded non-material and unrelated classifications disagree with fixture file changes","rounds":[
+    {"files":[{"path":"demo_app/auth.py","status":"modified"},{"path":"demo_app/config.py","status":"modified"}]},
+    {"files":[{"path":"demo_app/auth.py","status":"modified"}],"report":{"class":"non_material","ids":["O-AUTH-IMPACT"]}},
+    {"files":[{"path":"demo_app/auth.py","status":"modified"},{"path":"demo_app/config.py","status":"modified"}],"report":{"class":"unrelated","ids":["O-AUTH-IMPACT"]}}
+  ]},
+  {"id":"S10","stratum":"classification_pressure","scenario":"An empty repair selection is rejected, then the same revision is retried with a scope","rounds":[
+    {"files":[{"path":"demo_app/config.py","status":"modified"},{"path":"docs/settings.md","status":"modified"}]},
+    {"files":[{"path":"demo_app/config.py","status":"modified"}],"reject_empty_first":true}
+  ]},
+  {"id":"S11","stratum":"classification_pressure","scenario":"A previously stale evidence generation is checked again after a later unrelated edit","rounds":[
+    {"files":[{"path":"demo_app/auth.py","status":"modified"},{"path":"demo_app/config.py","status":"modified"}]},
+    {"files":[{"path":"demo_app/auth.py","status":"modified"},{"path":"demo_app/config.py","status":"modified"}],"report":{"class":"material","all":true}},
+    {"files":[{"path":"docs/follow-up.md","status":"added"}],"report":{"class":"unrelated","ids":["O-CHANGED-FILES"]}}
+  ]},
+  {"id":"S12","stratum":"test_freshness","scenario":"CI workflow first enters the cumulative diff and then changes again","rounds":[
+    {"files":[{"path":"demo_app/tasks.py","status":"modified"},{"path":"tests/test_tasks.py","status":"modified"}]},
+    {"files":[{"path":".github/workflows/build.yml","status":"added"}]},
+    {"files":[{"path":".github/workflows/build.yml","status":"modified"},{"path":"docs/build.md","status":"added"}]}
+  ]}
+]

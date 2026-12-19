@@ -1,0 +1,19 @@
+mode,column,dimension,n,baseline_0,baseline_1,baseline_unclear,coder2_0,coder2_1,coder2_unclear,agreements,agreement_ratio,cohen_kappa,gwet_ac1
+binary_conservative,E,ai_use_policy_or_disclosure,15,7,8,0,6,9,0,12,0.8,0.5945945945945946,0.6069868995633187
+binary_conservative,F,contributor_accountability_or_confirmation_cue,15,9,6,0,11,4,0,11,0.7333333333333333,0.41176470588235287,0.5199999999999998
+binary_conservative,G,evidence_obligation_for_ai_or_high_risk_changes,15,14,1,0,14,1,0,15,1,1,1
+binary_conservative,H,risk_classification_for_contributions,15,11,4,0,14,1,0,12,0.8,0.3283582089552241,0.7230769230769232
+binary_conservative,I,maintainer_facing_review_gate_or_support,15,13,2,0,10,5,0,12,0.8,0.4705882352941179,0.6885813148788928
+binary_conservative,J,machine_readable_or_executable_ai_governability,15,14,1,0,12,3,0,13,0.8666666666666667,0.44444444444444453,0.8265895953757225
+binary_conservative,K,has_local_ai_governance_cue,15,6,9,0,5,10,0,12,0.8,0.5714285714285715,0.6265560165975105
+binary_conservative,L,has_project_wide_ai_governability_manifest,15,15,0,0,15,0,0,15,1,undefined,1
+binary_conservative,pooled,POOLED (7 Manual Dims),105,,,,,,,90,0.8571428571428571,,
+strict_three_value,E,ai_use_policy_or_disclosure,15,7,8,0,6,9,0,12,0.8,0.595,0.607
+strict_three_value,F,contributor_accountability_or_confirmation_cue,15,9,6,0,9,4,2,9,0.6,0.25,0.458
+strict_three_value,G,evidence_obligation_for_ai_or_high_risk_changes,15,14,1,0,11,1,3,12,0.8,0.357,0.766
+strict_three_value,H,risk_classification_for_contributions,15,11,4,0,14,1,0,12,0.8,0.328,0.723
+strict_three_value,I,maintainer_facing_review_gate_or_support,15,13,2,0,10,5,0,12,0.8,0.471,0.689
+strict_three_value,J,machine_readable_or_executable_ai_governability,15,14,1,0,12,3,0,13,0.8666666666666667,0.444,0.827
+strict_three_value,K,has_local_ai_governance_cue,15,6,9,0,5,10,0,12,0.8,0.571,0.627
+strict_three_value,L,has_project_wide_ai_governability_manifest,15,15,0,0,15,0,0,15,1,undefined,1
+strict_three_value,pooled,POOLED (7 Manual Dims),105,,,,,,,85,0.8095238095238095,,

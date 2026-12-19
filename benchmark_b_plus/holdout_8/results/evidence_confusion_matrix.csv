@@ -1,0 +1,16 @@
+﻿group,system,oracle_total_prior_evidence,prior_evidence_excluded,total_prior_evidence,safe_retainable,should_invalidate,TP,FN,FP,TN,safe_retention_recall,retention_precision,stale_evidence_reuse_rate,historical_resurrection_count,historical_resurrection_unique_records,engine_failure_rounds
+all,realistic_platform_ci_checklist,105,0,105,34,71,30,4,47,24,0.882352941,0.389610390,0.661971831,0,0,0
+holdout_real_6,realistic_platform_ci_checklist,73,0,73,22,51,20,2,33,18,0.909090909,0.377358491,0.647058824,0,0,0
+all,agm_hardened_no_retention,105,0,105,34,71,0,34,0,71,0.000000000,,0.000000000,0,0,0
+holdout_real_6,agm_hardened_no_retention,73,0,73,22,51,0,22,0,51,0.000000000,,0.000000000,0,0,0
+all,agm_hardened_path_intersection,105,0,105,34,71,27,7,17,54,0.794117647,0.613636364,0.239436620,0,0,0
+holdout_real_6,agm_hardened_path_intersection,73,0,73,22,51,16,6,10,41,0.727272727,0.615384615,0.196078431,0,0,0
+all,agm_6939a66_pre_hardening,105,0,105,34,71,34,0,1,70,1.000000000,0.971428571,0.014084507,13,13,0
+holdout_real_6,agm_6939a66_pre_hardening,73,0,73,22,51,22,0,0,51,1.000000000,1.000000000,0.000000000,8,8,0
+all,agm_vnext_hardened,105,0,105,34,71,34,0,1,70,1.000000000,0.971428571,0.014084507,0,0,0
+holdout_real_6,agm_vnext_hardened,73,0,73,22,51,22,0,0,51,1.000000000,1.000000000,0.000000000,0,0,0
+holdout_synthetic_2,realistic_platform_ci_checklist,32,0,32,12,20,10,2,14,6,0.833333333,0.416666667,0.700000000,0,0,0
+holdout_synthetic_2,agm_hardened_no_retention,32,0,32,12,20,0,12,0,20,0.000000000,,0.000000000,0,0,0
+holdout_synthetic_2,agm_hardened_path_intersection,32,0,32,12,20,11,1,7,13,0.916666667,0.611111111,0.350000000,0,0,0
+holdout_synthetic_2,agm_6939a66_pre_hardening,32,0,32,12,20,12,0,1,19,1.000000000,0.923076923,0.050000000,5,5,0
+holdout_synthetic_2,agm_vnext_hardened,32,0,32,12,20,12,0,1,19,1.000000000,0.923076923,0.050000000,0,0,0

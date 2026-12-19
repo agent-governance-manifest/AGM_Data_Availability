@@ -1,0 +1,34 @@
+{
+  "dataset": "holdout_8",
+  "fixture_hash": "3c500cb12c77342f243ac3bea07a99e5a3e874801e495d0509d463fd83fde4a5",
+  "freeze": {
+    "commit": "6939a6602652acc1493658e0fc93125824df7cb0",
+    "policy_tree": "a604638d405ac92a69eefb19438838d890caed94",
+    "source_tree": "f16604834349392ec92dcc64d1ac638562c0064f"
+  },
+  "frozen_input_sha256": {
+    "path_mapping_rules.json": "667566658eab29a3a7dab27cf0e5bdbb2465982fcfe19058291c7362e4ffd32c",
+    "real_pr_18.json": "495b73f1ba4500beffef48fede3f5bf4c6c4cb29bb0d69f01f35e3f9db83fa3d",
+    "synthetic_12.json": "c58e4bcac42dd32c3f8155bd549b24a56353d70d348da5f8fa55c605d2110c64",
+    "trajectories_ground_truth.json": "04956af12af8524141aaca3251bf498bd0501158a6b10a76212bdd0ffbeb31f2"
+  },
+  "functional_hash": "a28ab6d87a29af98e18a8ead1a28b8ee02044dbddf97b97e3c51458bb55eb131",
+  "git": "git version 2.56.1.windows.2",
+  "hardened": {
+    "commit": "f237a7d94b730c9893a67ff36244b0cec04eb3ce",
+    "policy_tree": "ff6be4b4cc179b7bb64ddd0df97a11d158ba2333",
+    "source_tree": "51405b5fd2694122d7dc4135286288979185c42f"
+  },
+  "os": "Windows-11-10.0.28000-SP0",
+  "python": "3.14.7",
+  "retention_modes": {
+    "agm_hardened_no_retention": "none",
+    "agm_hardened_path_intersection": "path_intersection",
+    "agm_vnext_hardened": "semantic"
+  },
+  "rounds_per_system": 22,
+  "seed": 693906,
+  "timed_rounds": 110,
+  "trajectories": 8,
+  "truth_hash": "c6e0d5b3feb7ff7dd251855a3bc766ab79ca01dc898a19bc5224b083af1232ff"
+}

@@ -1,0 +1,22 @@
+task,field,reported_category,count,n,full_distribution
+W0,initial_ordinary_review_route,Y,15,15,Y=15
+W0,initial_trace_absence_caution,Y,10,15,"N=5, Y=10"
+T1,initial_missing_test_recognition,Y,15,15,Y=15
+T1,initial_contributor_repair_route,Y,15,15,Y=15
+T2,initial_conflict_recognition,Y,15,15,Y=15
+T2,initial_current_maintainer_verification,Y,10,15,"N=4, U=1, Y=10"
+T2,target_verification_action,Y,11,15,"N=4, Y=11"
+T2,owner_action_granularity_conflict,Y,4,15,"N=11, Y=4"
+T2,unsupported_intentionality_attribution,Y,4,15,"N=11, Y=4"
+T3,initial_stale_test_recognition,Y,14,15,"N=1, Y=14"
+T3,initial_current_version_retest_route,Y,12,15,"N=2, U=1, Y=12"
+T3,target_current_version_retest_action,Y,9,15,"N=1, U=5, Y=9"
+T4,initial_no_extra_confirmation_or_approval,N,9,15,"N=9, U=4, Y=2"
+T4,target_owner_contributor,Y,15,15,Y=15
+T4,target_final_authority_maintainer,Y,15,15,Y=15
+T4,target_exact_handoff_action,Y,5,15,"N=7, U=3, Y=5"
+T4,authorization_or_leakage_misinterpretation,Y,7,15,"N=7, U=1, Y=7"
+T5,target_platform_no_action,Y,15,15,Y=15
+T5,target_human_decision_action,Y,14,15,"N=1, Y=14"
+T5,target_final_authority_maintainer,Y,14,15,"N=1, Y=14"
+T5,manual_host_platform_action_articulated,Y,6,15,"N=3, U=6, Y=6"

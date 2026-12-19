@@ -1,0 +1,6 @@
+v01_contributor_code,task,missing_fields_zero_based_indices,frozen_v52_result,archived_record
+004,C,evidence_items[1].command; evidence_items[1].result,failed frozen strict validation,participant_004_task_c_evidence_final.json
+008,A,review_gate.required,passed via bool(None) == False,participant_008_task_a_evidence_final.json
+008,B,review_gate.required,failed frozen strict validation,participant_008_task_b_evidence_final.json
+008,C,review_gate.required,failed frozen strict validation,participant_008_task_c_evidence_final.json
+013,C,evidence_items[1].command; evidence_items[1].result,failed frozen strict validation,participant_013_task_c_evidence_final.json

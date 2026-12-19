@@ -1,0 +1,21 @@
+item,repository,dimension,first_coder,baseline,coder2,final,resolution,joint_rationale
+A01,astral-sh/uv,contributor_accountability_or_confirmation_cue,0,0,unclear,0,Keep_Baseline,引用的外部政策文件未收录在冻结 docs/ 快照中，按快照可观察保守口径计 0（保留 Coder_2 的 unclear 审计记录）。
+A02,astral-sh/uv,evidence_obligation_for_ai_or_high_risk_changes,0,0,unclear,0,Keep_Baseline,引用的外部政策文件未收录在冻结 docs/ 快照中，按快照可观察保守口径计 0（保留 Coder_2 的 unclear 审计记录）。
+A03,cline/cline,risk_classification_for_contributions,0,1,0,0,Joint_Reinterpretation,共同决定，符合严格定义
+A04,fastapi/fastapi,ai_use_policy_or_disclosure,0,0,1,1,Adopt_Coder2,确系新发现
+A05,fastapi/fastapi,contributor_accountability_or_confirmation_cue,0,0,unclear,0,Keep_Baseline,引用的外部政策文件未收录在冻结 docs/ 快照中，按快照可观察保守口径计 0（保留 Coder_2 的 unclear 审计记录）。
+A06,fastapi/fastapi,evidence_obligation_for_ai_or_high_risk_changes,0,0,unclear,0,Keep_Baseline,引用的外部政策文件未收录在冻结 docs/ 快照中，按快照可观察保守口径计 0（保留 Coder_2 的 unclear 审计记录）。
+A07,fastapi/fastapi,maintainer_facing_review_gate_or_support,0,0,1,1,Adopt_Coder2,确系新发现
+A08,fastapi/fastapi,machine_readable_or_executable_ai_governability,0,0,1,1,Adopt_Coder2,确系新发现
+A09,langchain-ai/langchain,contributor_accountability_or_confirmation_cue,0,1,0,0,Joint_Reinterpretation,共同决定，符合严格定义
+A10,langchain-ai/langchain,risk_classification_for_contributions,0,1,0,0,Joint_Reinterpretation,共同决定，符合严格定义
+A11,langchain-ai/langchain,maintainer_facing_review_gate_or_support,0,0,1,1,Adopt_Coder2,确系新发现
+A12,langchain-ai/langchain,machine_readable_or_executable_ai_governability,0,0,1,1,Adopt_Coder2,确认有相关内容，虽然比较简单，但也可以认为越过了边界
+A13,openssl/openssl,ai_use_policy_or_disclosure,1,1,0,0,Joint_Reinterpretation,共同决定，没有满足门槛
+A14,openssl/openssl,contributor_accountability_or_confirmation_cue,1,1,0,0,Joint_Reinterpretation,共同决定，没有满足门槛
+A15,openssl/openssl,maintainer_facing_review_gate_or_support,0,0,1,1,Adopt_Coder2,确系新发现
+A16,pnpm/pnpm,contributor_accountability_or_confirmation_cue,1,1,0,0,Adopt_Coder2,同意 C2 意见：原文仅要求 Agent 工具与模型署名（已归入 Col E 披露），未要求人类审核确认或责任签署，故 Col F 计 0。
+A17,pnpm/pnpm,risk_classification_for_contributions,0,1,0,0,Joint_Reinterpretation,共同决定，应当不满足严格定义
+A18,psf/requests,ai_use_policy_or_disclosure,0,0,1,0,Joint_Reinterpretation,共同决定：统一将编码范围限定在冻结 docs/ 抓取文本内，未收录进 docs/ 的文件按保守口径计 0。
+A19,psf/requests,contributor_accountability_or_confirmation_cue,0,0,1,0,Keep_Baseline,共同决定：统一将编码范围限定在冻结 docs/ 抓取文本内，未收录进 docs/ 的文件按保守口径计 0。
+A20,scikit-learn/scikit-learn,evidence_obligation_for_ai_or_high_risk_changes,0,0,unclear,0,Keep_Baseline,共同决定：统一将编码范围限定在冻结 docs/ 抓取文本内，未收录进 docs/ 的文件按保守口径计 0。

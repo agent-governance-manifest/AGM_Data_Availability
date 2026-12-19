@@ -1,0 +1,20 @@
+repository,column,pre_harmonization,candidate,final,decision,rationale
+ClickHouse/ClickHouse,I,0,1,0,驳回,生成代码责任与低投入 PR 关闭的条款不足以确定专门的 AI 审查门槛。保守边界与 astral-sh/uv 一致。
+denoland/deno,I,0,1,0,驳回,模板中的披露警示不足以确定维护者面向 AI 的独立评审门控。保守边界与 astral-sh/uv 一致。
+google-gemini/gemini-cli,G,0,1,1,采纳,按冻结快照复核建议采纳。
+google-gemini/gemini-cli,H,0,1,1,采纳,按冻结快照复核建议采纳。
+google-gemini/gemini-cli,I,0,1,1,采纳,按冻结快照复核建议采纳。
+google-gemini/gemini-cli,J,0,1,0,驳回,敏感改动的评估和额外审批工作流未实施 AI 贡献治理规则。编码边界与 openssl 的非 AI 专项高危工作流一致。
+OpenHands/OpenHands,J,1,0,0,采纳,按冻结快照复核建议采纳。
+oven-sh/bun,E,0,1,1,采纳,按冻结快照复核建议采纳。
+oven-sh/bun,G,0,1,1,采纳,按冻结快照复核建议采纳。
+oven-sh/bun,H,0,1,1,采纳,按冻结快照复核建议采纳。
+oven-sh/bun,I,0,1,1,采纳,按冻结快照复核建议采纳。
+oven-sh/bun,J,0,1,1,采纳,按冻结快照复核建议采纳。
+pytorch/pytorch,I,0,1,1,采纳,按冻结快照复核建议采纳。
+run-llama/llama_index,G,0,1,1,采纳,按冻结快照复核建议采纳。
+systemd/systemd,I,1,0,0,采纳,按冻结快照复核建议采纳。
+systemd/systemd,J,1,0,0,采纳,按冻结快照复核建议采纳。
+torvalds/linux,F,unclear,0,0,采纳,按冻结快照复核建议采纳。
+vercel/next.js,H,0,1,1,采纳,按冻结快照复核建议采纳。
+vercel/next.js,I,0,1,1,采纳,按冻结快照复核建议采纳。
